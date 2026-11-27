@@ -287,6 +287,7 @@
 2026-11-11 15:34:04.522: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-11-11 15:34:04.522: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-11-11 15:34:57.446: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+<<<<<<< Updated upstream
 2026-11-26 14:18:26.461: [INFO] CurrentProfilePath: C:\Users\PC RACING\Documents\COSAS-DE-CLASE\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
 2026-11-26 14:18:26.461: [INFO] Profiles total count: 1
 2026-11-26 14:18:26.461: [INFO] Profile: name=Perfil 1 path=C:\Users\PC RACING\Documents\COSAS-DE-CLASE\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-11T15:34:57.392Z
@@ -326,3 +327,15 @@
 2026-11-26 17:11:57.671: [INFO] BookmarkModelLoaded, ids_reassigned: 0
 2026-11-26 17:11:57.671: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-11-26 17:11:57.671: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+=======
+2026-11-26 12:36:49.667: [INFO] CurrentProfilePath: C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 12:36:49.667: [INFO] Profiles total count: 1
+2026-11-26 12:36:49.667: [INFO] Profile: name=Perfil 1 path=C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-11T15:34:57.392Z
+2026-11-26 12:36:49.667: [INFO] LastUsedProfileDir: C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 12:36:49.667: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-11T15:34:57.392Z
+2026-11-26 12:36:49.667: [INFO] OnDoneLoading sync enabled: 0
+2026-11-26 12:36:49.667: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-26 12:36:49.667: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-26 12:36:49.667: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 12:37:15.537: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+>>>>>>> Stashed changes

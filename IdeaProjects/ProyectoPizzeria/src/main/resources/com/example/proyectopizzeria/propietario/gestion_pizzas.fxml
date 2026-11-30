@@ -1,14 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
-
-</AnchorPane>
+<HBox stylesheets="@../css/estilos.css" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox styleClass="drawer" prefHeight="250.0" prefWidth="138.0">
+         <children>
+            <StackPane prefHeight="360.0" prefWidth="160.0">
+               <children>
+                  <BorderPane prefHeight="200.0" prefWidth="160.0">
+                     <left>
+                        <VBox prefHeight="200.0" prefWidth="160.0" BorderPane.alignment="CENTER">
+                           <children>
+                              <HBox alignment="CENTER" prefHeight="80.0" prefWidth="160.0">
+                                 <children>
+                                    <ImageView fitHeight="69.0" fitWidth="102.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../images/pizzeria_olivera.jpg" />
+                                       </image>
+                                    </ImageView>
+                                 </children>
+                              </HBox>
+                              <Button mnemonicParsing="false" text="Inicio" />
+                              <Button mnemonicParsing="false" text="Pizzas" />
+                              <Button mnemonicParsing="false" text="Clientes" />
+                              <Button mnemonicParsing="false" text="Top clientes" />
+                              <Button mnemonicParsing="false" text="Pedidos" />
+                              <Button mnemonicParsing="false" text="Mi perfil" />
+                              <Button mnemonicParsing="false" text="Cerrar sesión" />
+                           </children>
+                        </VBox>
+                     </left>
+                     <top>
+                        <VBox prefHeight="49.0" prefWidth="160.0" BorderPane.alignment="CENTER">
+                           <children>
+                              <Button mnemonicParsing="false">
+                                 <graphic>
+                                    <ImageView fitHeight="36.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true" />
+                                 </graphic></Button>
+                           </children>
+                        </VBox>
+                     </top>
+                  </BorderPane>
+               </children></StackPane>
+         </children></VBox>
+      <VBox prefHeight="250.0" prefWidth="340.0">
+         <children>
+            <HBox prefHeight="40.0" prefWidth="358.0">
+               <children>
+                  <ImageView fitHeight="57.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true" />
+                  <Label text="Gestión de Pizzas" />
+                  <Button styleClass="boton-granate" mnemonicParsing="false" text="Nueva pizza" />
+               </children>
+            </HBox>
+            <TableView prefHeight="200.0" prefWidth="200.0">
+              <columns>
+                <TableColumn prefWidth="75.0" text="Nombre" />
+                <TableColumn prefWidth="75.0" text="Precio" />
+                  <TableColumn prefWidth="75.0" text="Stock" />
+                  <TableColumn prefWidth="75.0" text="Acciones" />
+              </columns>
+            </TableView>
+         </children>
+      </VBox>
+   </children>
+</HBox>

@@ -339,3 +339,12 @@
 2026-11-26 12:36:49.667: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-11-26 12:37:15.537: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 >>>>>>> Stashed changes
+2026-11-27 09:00:29.841: [INFO] CurrentProfilePath: C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-27 09:00:29.841: [INFO] Profiles total count: 1
+2026-11-27 09:00:29.841: [INFO] Profile: name=Perfil 1 path=C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-27 09:00:29.841: [INFO] LastUsedProfileDir: C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-27 09:00:29.841: [INFO] OnDoneLoading sync enabled: 0
+2026-11-27 09:00:29.841: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-27 09:00:29.841: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-27 09:00:29.841: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 09:06:27.597: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

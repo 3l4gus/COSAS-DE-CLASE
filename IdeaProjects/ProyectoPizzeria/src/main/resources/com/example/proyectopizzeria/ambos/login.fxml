@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
    <children>
       <VBox prefHeight="350.0" prefWidth="215.0" />
       <VBox alignment="TOP_CENTER" prefHeight="400.0" prefWidth="231.0">
@@ -14,13 +13,9 @@
             <Label text="Iniciar sesión" />
             <TextField text="Usuario" />
             <TextField text="Contraseña" />
-            <Button mnemonicParsing="false" text="Entrar" />
-            <TextField text="¿No tienes cuenta?">
-               <VBox.margin>
-                  <Insets />
-               </VBox.margin>
-            </TextField>
-            <Button mnemonicParsing="false" text="Registrarse" />
+            <Button mnemonicParsing="false" styleClass="boton-granate" text="Entrar" />
+            <Label text="¿No tienes cuenta?" />
+            <Button mnemonicParsing="false" styleClass="boton-beige" text="Registrarse" />
          </children>
       </VBox>
    </children>

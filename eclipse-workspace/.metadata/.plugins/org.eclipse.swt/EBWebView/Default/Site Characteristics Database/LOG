@@ -1,5 +1,3 @@
-<<<<<<< Updated upstream
-=======
-2026/11/26-13:36:49.692 f74 Creating DB C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database since it was missing.
-2026/11/26-13:36:49.701 f74 Reusing MANIFEST C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/MANIFEST-000001
->>>>>>> Stashed changes
+2026/11/27-10:00:29.829 12c8 Reusing MANIFEST C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/MANIFEST-000001
+2026/11/27-10:00:29.830 12c8 Recovering log #3
+2026/11/27-10:00:29.831 12c8 Reusing old log C:\Users\Dell\Documents\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/000003.log 

@@ -4,40 +4,49 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox stylesheets="@../css/estilos.css" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <VBox prefHeight="350.0" prefWidth="246.0" />
-      <VBox prefHeight="350.0" prefWidth="449.0">
+      <VBox prefHeight="350.0" prefWidth="160.0" />
+      <VBox prefHeight="350.0" prefWidth="340.0">
          <children>
-            <HBox prefHeight="100.0" prefWidth="200.0" />
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <VBox prefHeight="100.0" prefWidth="257.0">
+                     <children>
+                        <Label text="Bienvenido, Propietario" />
+                        <Label text="Gestiona tu pizzeria desde aquí" />
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="100.0" fitWidth="112.0" pickOnBounds="true" preserveRatio="true" />
+               </children></HBox>
             <HBox prefHeight="100.0" prefWidth="200.0">
                <children>
                   <VBox prefHeight="200.0" prefWidth="100.0">
                      <children>
                         <ImageView fitHeight="62.0" fitWidth="67.0" pickOnBounds="true" preserveRatio="true" />
                         <Label text="Label" />
-                        <Label text="Label" />
+                        <Label text="Pizzas" />
                      </children>
                   </VBox>
                   <VBox prefHeight="200.0" prefWidth="100.0">
                      <children>
                         <ImageView fitHeight="52.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true" />
                         <Label text="Label" />
-                        <Label text="Label" />
+                        <Label text="Clientes" />
                      </children>
                   </VBox>
                   <VBox prefHeight="200.0" prefWidth="100.0">
                      <children>
                         <ImageView fitHeight="66.0" fitWidth="65.0" pickOnBounds="true" preserveRatio="true" />
                         <Label text="Label" />
-                        <Label text="Label" />
+                        <Label text="Pedidos" />
                      </children>
                   </VBox>
                   <VBox prefHeight="200.0" prefWidth="100.0">
                      <children>
                         <ImageView fitHeight="61.0" fitWidth="52.0" pickOnBounds="true" preserveRatio="true" />
                         <Label text="Label" />
-                        <Label text="Label" />
+                        <Label text="Disponible" />
                      </children>
                   </VBox>
                </children>

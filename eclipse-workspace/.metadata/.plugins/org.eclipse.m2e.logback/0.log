@@ -3501,3 +3501,4 @@ org.eclipse.core.runtime.CoreException: Launch configuration Ejercicio1 (1) refe
 =======
 2026-11-26 13:36:42,965 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
 >>>>>>> Stashed changes
+2026-11-27 10:00:22,921 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.

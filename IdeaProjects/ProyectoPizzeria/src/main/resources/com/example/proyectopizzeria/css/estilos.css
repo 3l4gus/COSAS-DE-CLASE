@@ -1,6 +1,6 @@
 /* ================= COLORES ================= */
 .root {
-    -color-drawer: #800000;
+    -color-drawer: #700203;
     -color-fondo: #F7F2E4;          /* beige clarito */
     -color-fondo-oscuro: #EBE3CC;   /* beige un poco más oscuro (botones, cabeceras) */
     -color-borde: #CDBF9A;
@@ -19,6 +19,12 @@
 /* ================= GENERAL (letras negras) ================= */
 .label {
     -fx-text-fill: black;
+}
+
+.label-titulo {
+    -fx-text-fill: #371d1d;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
 }
 
 .titulo {
@@ -114,6 +120,7 @@
     -fx-border-radius: 4;
     -fx-background-radius: 4;
     -fx-cursor: hand;
+    -fx-font-weight: bold;
 }
 
 .boton-granate:hover {
@@ -128,12 +135,13 @@
 
 /* Botón secundario: beige con letras granates */
 .boton-beige {
-    -fx-background-color: -color-fondo-oscuro;
+    -fx-background-color: -color-fondo;
     -fx-text-fill: -color-drawer;
-    -fx-border-color: -color-drawer;
+    -fx-border-color: -color-fondo;
     -fx-border-radius: 4;
     -fx-background-radius: 4;
     -fx-cursor: hand;
+    -fx-font-weight: bold;
 }
 
 .boton-beige:hover {

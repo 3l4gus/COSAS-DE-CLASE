@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox stylesheets="@../css/estilos.css" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
    <children>
       <VBox prefHeight="350.0" prefWidth="160.0" />
       <VBox prefHeight="350.0" prefWidth="340.0">
@@ -16,10 +17,13 @@
                         <Label text="Bienvenido, Propietario" />
                         <Label text="Gestiona tu pizzeria desde aquí" />
                      </children>
+                     <HBox.margin>
+                        <Insets left="20.0" />
+                     </HBox.margin>
                   </VBox>
                   <ImageView fitHeight="100.0" fitWidth="112.0" pickOnBounds="true" preserveRatio="true" />
                </children></HBox>
-            <HBox prefHeight="100.0" prefWidth="200.0">
+            <HBox prefHeight="135.0" prefWidth="354.0">
                <children>
                   <VBox prefHeight="200.0" prefWidth="100.0">
                      <children>
@@ -51,7 +55,10 @@
                   </VBox>
                </children>
             </HBox>
-            <ImageView fitHeight="150.0" fitWidth="354.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fitHeight="119.0" fitWidth="354.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/inicio_propietario_pizzeria.jpeg" />
+               </image></ImageView>
          </children></VBox>
    </children>
 </HBox>

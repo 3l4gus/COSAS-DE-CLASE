@@ -1,32 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox stylesheets="@../css/estilos.css" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <VBox alignment="TOP_CENTER" prefHeight="350.0" prefWidth="270.0">
+      <VBox alignment="TOP_CENTER" prefHeight="350.0" prefWidth="329.0">
          <children>
             <HBox prefHeight="100.0" prefWidth="200.0">
                <children>
-                  <ImageView fitHeight="102.0" fitWidth="97.0" pickOnBounds="true" preserveRatio="true" />
-                  <VBox prefHeight="200.0" prefWidth="100.0">
+                  <ImageView fitHeight="79.0" fitWidth="83.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/slice_pizza_granate.png" />
+                     </image>
+                     <HBox.margin>
+                        <Insets left="10.0" top="10.0" />
+                     </HBox.margin></ImageView>
+                  <VBox prefHeight="80.0" prefWidth="185.0">
                      <children>
-                        <Label text="Registro" />
-                        <Label text="Crea tu cuenta de cliente" />
+                        <Label styleClass="label-titulo" text="Registro" />
+                        <Label text="Crea tu cuenta de cliente">
+                           <VBox.margin>
+                              <Insets top="5.0" />
+                           </VBox.margin></Label>
                      </children>
+                     <HBox.margin>
+                        <Insets left="20.0" top="20.0" />
+                     </HBox.margin>
                   </VBox>
                </children>
             </HBox>
-            <TextField text="Nombre y apellidos" />
-            <TextField text="Usuario" />
-            <TextField text="Correo electrónico" />
-            <TextField text="Contraseña" />
-            <TextField text="Confirmar contraseña" />
-            <Button styleClass="boton-granate" mnemonicParsing="false" text="Registrarse" />
-            <Button styleClass="boton-beige" mnemonicParsing="false" text="Volver al login" />
+            <TextField text="Nombre y apellidos">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" />
+               </VBox.margin></TextField>
+            <TextField text="Usuario">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin></TextField>
+            <TextField text="Correo electrónico">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin></TextField>
+            <TextField text="Contraseña">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin></TextField>
+            <TextField text="Confirmar contraseña">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin></TextField>
+            <Button mnemonicParsing="false" prefHeight="30.0" prefWidth="284.0" styleClass="boton-granate" text="Registrarse">
+               <VBox.margin>
+                  <Insets top="5.0" />
+               </VBox.margin></Button>
+            <Button mnemonicParsing="false" prefHeight="30.0" prefWidth="150.0" styleClass="boton-beige" text="Volver al login">
+               <VBox.margin>
+                  <Insets top="5.0" />
+               </VBox.margin></Button>
          </children></VBox>
-      <VBox alignment="TOP_CENTER" prefHeight="350.0" prefWidth="273.0" />
+      <VBox alignment="CENTER_RIGHT" prefHeight="351.0" prefWidth="176.0">
+         <children>
+            <ImageView fitHeight="351.0" fitWidth="281.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/pizzeria_login.png" />
+               </image>
+            </ImageView>
+         </children></VBox>
    </children>
 </HBox>

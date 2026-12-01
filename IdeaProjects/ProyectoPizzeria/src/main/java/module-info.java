@@ -4,5 +4,6 @@ module com.example.proyectopizzeria {
 
 
     opens com.example.proyectopizzeria to javafx.fxml;
+    opens com.example.proyectopizzeria.controllers to javafx.fxml;
     exports com.example.proyectopizzeria;
 }

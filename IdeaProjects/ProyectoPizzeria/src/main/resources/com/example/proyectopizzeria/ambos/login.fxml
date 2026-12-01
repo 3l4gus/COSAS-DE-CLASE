@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.LoginController">
    <children>
       <VBox prefHeight="350.0" prefWidth="173.0">
          <children>
@@ -34,7 +34,7 @@
                <VBox.margin>
                   <Insets top="10.0" />
                </VBox.margin></TextField>
-            <Button mnemonicParsing="false" prefHeight="32.0" prefWidth="300.0" styleClass="boton-granate" text="Entrar">
+            <Button mnemonicParsing="false" onAction="#onEntrarButtonClick" prefHeight="32.0" prefWidth="300.0" styleClass="boton-granate" text="Entrar">
                <VBox.margin>
                   <Insets top="10.0" />
                </VBox.margin></Button>
@@ -42,7 +42,7 @@
                <VBox.margin>
                   <Insets top="15.0" />
                </VBox.margin></Label>
-            <Button mnemonicParsing="false" prefHeight="32.0" prefWidth="130.0" styleClass="boton-beige" text="Registrarse">
+            <Button mnemonicParsing="false" onAction="#onRegistrarseButtonClick" prefHeight="32.0" prefWidth="130.0" styleClass="boton-beige" text="Registrarse">
                <VBox.margin>
                   <Insets top="10.0" />
                </VBox.margin></Button>

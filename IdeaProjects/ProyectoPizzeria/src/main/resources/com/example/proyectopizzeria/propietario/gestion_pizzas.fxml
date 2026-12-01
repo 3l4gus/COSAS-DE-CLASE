@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="600.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.GestionPizzasController">
    <children>
       <VBox prefHeight="250.0" prefWidth="138.0" styleClass="drawer">
          <children>
@@ -16,25 +17,65 @@
                            <children>
                               <HBox alignment="CENTER" prefHeight="80.0" prefWidth="160.0">
                                  <children>
-                                    <ImageView fitHeight="69.0" fitWidth="102.0" pickOnBounds="true" preserveRatio="true">
+                                    <ImageView fitHeight="69.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true">
                                        <image>
                                           <Image url="@../images/pizzeria_olivera.jpg" />
                                        </image>
                                     </ImageView>
                                  </children>
                               </HBox>
-                              <Button mnemonicParsing="false" text="Inicio" />
-                              <Button mnemonicParsing="false" text="Pizzas" />
-                              <Button mnemonicParsing="false" text="Clientes" />
-                              <Button mnemonicParsing="false" text="Top clientes" />
-                              <Button mnemonicParsing="false" text="Pedidos" />
-                              <Button mnemonicParsing="false" text="Mi perfil" />
-                              <Button mnemonicParsing="false" text="Cerrar sesión" />
+                              <Button mnemonicParsing="false" text="Inicio">
+                                 <graphic>
+                                    <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../images/icono-casa-blanco.png" />
+                                       </image>
+                                    </ImageView>
+                                 </graphic></Button>
+                              <Button mnemonicParsing="false" text="Pizzas">
+                                 <graphic>
+                                    <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../images/slice_pizza_blanco.png" />
+                                       </image>
+                                    </ImageView>
+                                 </graphic></Button>
+                              <Button mnemonicParsing="false" text="Clientes">
+                                 <graphic>
+                                    <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../images/icono-grupo-blanco.png" />
+                                       </image>
+                                    </ImageView>
+                                 </graphic></Button>
+                              <Button mnemonicParsing="false" text="Top clientes">
+                                 <graphic>
+                                    <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" />
+                                 </graphic></Button>
+                              <Button mnemonicParsing="false" text="Pedidos">
+                                 <graphic>
+                                    <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../images/carta_restaurante_blanco.png" />
+                                       </image>
+                                    </ImageView>
+                                 </graphic></Button>
+                              <Button mnemonicParsing="false" text="Mi perfil">
+                                 <graphic>
+                                    <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" />
+                                 </graphic></Button>
+                              <Button mnemonicParsing="false" text="Cerrar sesión">
+                                 <graphic>
+                                    <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../images/icono-cerrar-sesion-blanco.png" />
+                                       </image></ImageView>
+                                 </graphic></Button>
                            </children>
                         </VBox>
                      </left>
                      <top>
-                        <VBox prefHeight="49.0" prefWidth="160.0" BorderPane.alignment="CENTER">
+                        <VBox prefHeight="30.0" prefWidth="160.0" BorderPane.alignment="CENTER">
                            <children>
                               <Button mnemonicParsing="false">
                                  <graphic>
@@ -51,11 +92,26 @@
          </children></VBox>
       <VBox prefHeight="250.0" prefWidth="340.0">
          <children>
-            <HBox prefHeight="40.0" prefWidth="358.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="40.0" prefWidth="358.0">
                <children>
-                  <ImageView fitHeight="57.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true" />
-                  <Label text="Gestión de Pizzas" />
-                  <Button mnemonicParsing="false" styleClass="boton-granate" text="Nueva pizza" />
+                  <ImageView fitHeight="57.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/slice_pizza_granate.png" />
+                     </image></ImageView>
+                  <Label styleClass="label-titulo" text="Gestión de Pizzas">
+                     <HBox.margin>
+                        <Insets left="5.0" />
+                     </HBox.margin></Label>
+                  <Button mnemonicParsing="false" onAction="#onNuevaPizzaButtonClick" styleClass="boton-granate" text="Nueva pizza">
+                     <HBox.margin>
+                        <Insets left="20.0" />
+                     </HBox.margin>
+                     <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/icono-mas-blanco.png" />
+                           </image></ImageView>
+                     </graphic></Button>
                </children>
             </HBox>
             <TableView prefHeight="200.0" prefWidth="200.0">

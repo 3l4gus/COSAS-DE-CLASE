@@ -27,6 +27,17 @@
     -fx-font-size: 20px;
 }
 
+.label-semititulo {
+    -fx-text-fill: #371d1d;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+}
+
+.label-subtitulo {
+    -fx-text-fill: #371d1d;
+    -fx-font-size: 15px;
+}
+
 .titulo {
     -fx-font-size: 20px;
     -fx-font-weight: bold;
@@ -152,4 +163,11 @@
 .boton-beige:pressed {
     -fx-background-color: #D9C9A3; /* beige más oscuro */
     -fx-text-fill: -color-drawer;
+}
+
+.vbox-redondos {
+    -fx-background-color: -color-fondo-oscuro;
+    -fx-background-radius: 4;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 4;
 }

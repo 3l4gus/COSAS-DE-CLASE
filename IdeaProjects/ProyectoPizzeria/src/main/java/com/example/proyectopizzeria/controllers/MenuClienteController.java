@@ -4,6 +4,7 @@ import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
+import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.StackPane;
@@ -19,6 +20,17 @@ public class MenuClienteController {
     @FXML
     private StackPane contenedorContenido;
 
+    @FXML
+    public void initialize(){
+        drawer.setVisible(false);
+    }
+
+    public void mostrarDrawer(ActionEvent actionEvent) {
+        boolean mostrar = !drawer.isVisible();
+
+        drawer.setVisible(mostrar);
+    }
+
     public void cerrarDrawer(MouseEvent mouseEvent) {
         if (drawer.isVisible()) {
 
@@ -26,20 +38,17 @@ public class MenuClienteController {
         }
     }
 
-    // Método que cambia la vista actual por otra que le indicamos en los parámetros
-    public void cambiarVista(ActionEvent actionEvent, String fxml, int ancho, int alto) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
-        Scene scene = new Scene(fxmlLoader.load(), ancho, alto);
+    private void cargarVista(String ruta) {
 
-        Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource(ruta));
+            Parent vista = loader.load();
 
-        stage.setScene(scene);
-        stage.show();
-    }
+            contenedorContenido.getChildren().clear();
 
-    public void mostrarDrawer(ActionEvent actionEvent) {
-        boolean mostrar = !drawer.isVisible();
+            contenedorContenido.getChildren().add(vista);
+        } catch (IOException e) {
+        }
 
-        drawer.setVisible(mostrar);
     }
 }

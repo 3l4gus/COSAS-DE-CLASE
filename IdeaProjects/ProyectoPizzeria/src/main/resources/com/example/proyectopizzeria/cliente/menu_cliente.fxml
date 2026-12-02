@@ -4,11 +4,11 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<StackPane stylesheets="@../css/estilos.css" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onMouseClicked="#cerrarDrawer" prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.MenuClienteController">
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onMouseClicked="#cerrarDrawer" prefHeight="400.0" prefWidth="500.0" styleClass="drawer" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.MenuClienteController">
          <children>
             <BorderPane prefHeight="200.0" prefWidth="200.0">
                <center>
-                  <StackPane onMouseClicked="#cerrarDrawer" prefHeight="370.0" prefWidth="500.0" BorderPane.alignment="CENTER" />
+                  <StackPane fx:id="contenedorContenido" prefHeight="370.0" prefWidth="500.0" BorderPane.alignment="CENTER" />
                </center>
                <top>
                   <VBox prefHeight="19.0" prefWidth="600.0" styleClass="drawer" BorderPane.alignment="CENTER">
@@ -25,7 +25,7 @@
                </children></VBox>
                </top>
          <left>
-            <VBox prefHeight="370.0" prefWidth="155.0" BorderPane.alignment="CENTER">
+            <VBox fx:id="drawer" prefHeight="370.0" prefWidth="155.0" BorderPane.alignment="CENTER">
                <children>
                         <HBox alignment="CENTER" prefHeight="80.0" prefWidth="160.0">
                            <children>

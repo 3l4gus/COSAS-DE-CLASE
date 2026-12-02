@@ -5,7 +5,7 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="340.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.EditarPerfilController">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="440.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.EditarPerfilController">
    <children>
       <VBox prefHeight="350.0" prefWidth="340.0">
          <children>
@@ -48,13 +48,13 @@
                <children>
                   <Button mnemonicParsing="false" onAction="#onGuardarButtonClick" prefHeight="26.0" prefWidth="370.0" styleClass="boton-granate" text="Guardar">
                      <HBox.margin>
-                        <Insets left="20.0" right="20.0" top="5.0" />
+                        <Insets left="20.0" right="20.0" top="15.0" />
                      </HBox.margin></Button>
                </children>
             </HBox>
-            <ImageView fitHeight="127.0" fitWidth="340.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitHeight="127.0" fitWidth="440.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../images/banner_340x113.jpeg" />
+                  <Image url="@../images/banner_440x113.jpg" />
                </image>
                <VBox.margin>
                   <Insets top="22.0" />

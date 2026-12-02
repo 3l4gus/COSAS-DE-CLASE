@@ -5,9 +5,9 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="340.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.InicioPropietarioController">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="440.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.InicioPropietarioController">
    <children>
-      <VBox prefHeight="350.0" prefWidth="340.0">
+      <VBox prefHeight="350.0" prefWidth="440.0">
          <children>
             <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
                <children>
@@ -28,7 +28,7 @@
                         <Insets right="10.0" />
                      </HBox.margin></ImageView>
                </children></HBox>
-            <HBox prefHeight="135.0" prefWidth="340.0">
+            <HBox prefHeight="140.0" prefWidth="340.0">
                <children>
                   <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" styleClass="vbox-redondos">
                      <children>
@@ -43,7 +43,7 @@
                         <Label text="Pizzas" />
                      </children>
                      <HBox.margin>
-                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                        <Insets bottom="5.0" left="12.0" right="5.0" top="5.0" />
                      </HBox.margin>
                   </VBox>
                   <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" styleClass="vbox-redondos">
@@ -96,9 +96,9 @@
                   </VBox>
                </children>
             </HBox>
-            <ImageView fitHeight="119.0" fitWidth="340.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitHeight="119.0" fitWidth="440.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../images/inicio_propietario_pizzeria.jpeg" />
+                  <Image url="@../images/banner_440x113.jpg" />
                </image></ImageView>
          </children></VBox>
    </children>

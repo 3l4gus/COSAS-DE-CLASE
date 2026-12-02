@@ -1,106 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox fx:controller="com.example.proyectopizzeria.controllers.InicioClienteController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
-   <children>
-      <VBox prefHeight="350.0" prefWidth="170.0" styleClass="drawer">
-         <children>
-            <StackPane prefHeight="367.0" prefWidth="170.0">
-               <children>
-                  <BorderPane prefHeight="351.0" prefWidth="170.0">
-                     <top>
-                        <VBox prefHeight="30.0" prefWidth="79.0" BorderPane.alignment="CENTER">
-                           <children>
-                              <Button mnemonicParsing="false">
-                                 <graphic>
-                                    <ImageView fitHeight="33.0" fitWidth="32.0" pickOnBounds="true" preserveRatio="true">
-                                       <image>
-                                          <Image url="@../images/tres_lineas_blancas_redondeadas.png" />
-                                       </image></ImageView>
-                                 </graphic>
-                              </Button>
-                           </children>
-                        </VBox>
-                     </top>
-                     <left>
-                        <VBox prefHeight="217.0" prefWidth="160.0" BorderPane.alignment="CENTER">
-                           <children>
-                              <HBox alignment="CENTER" prefHeight="80.0" prefWidth="160.0">
-                                 <children>
-                                    <ImageView fitHeight="69.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true">
-                                       <image>
-                                          <Image url="@../images/pizzeria_olivera.jpg" />
-                                       </image>
+<AnchorPane stylesheets="@../css/estilos.css" prefHeight="350.0" prefWidth="340.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.InicioClienteController">
+    <VBox prefHeight="350.0" prefWidth="340.0" BorderPane.alignment="CENTER">
+        <children>
+            <ImageView fitHeight="196.0" fitWidth="340.0" pickOnBounds="true" preserveRatio="true">
+                <image>
+                    <Image url="@../images/titulo_inicio_clientes.jpeg" />
+                </image>
+            </ImageView>
+            <HBox alignment="CENTER" prefHeight="173.0" prefWidth="335.0">
+                <children>
+                    <Button mnemonicParsing="false" onAction="#onNuestraCartaPortadaButtonClick" prefHeight="124.0" prefWidth="95.0">
+                        <graphic>
+                            <VBox alignment="CENTER" prefHeight="52.0" prefWidth="110.0">
+                                <children>
+                                    <ImageView fitHeight="61.0" fitWidth="65.0" pickOnBounds="true" preserveRatio="true">
+                                        <image>
+                                            <Image url="@../images/slice_pizza_granate.png" />
+                                        </image>
                                     </ImageView>
-                                 </children>
-                              </HBox>
-                              <Button mnemonicParsing="false" text="Inicio">
-                                 <graphic>
-                                    <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
-                                       <image>
-                                          <Image url="@../images/icono-casa-blanco.png" />
-                                       </image></ImageView>
-                                 </graphic></Button>
-                              <Button mnemonicParsing="false" text="Carta">
-                                 <graphic>
-                                    <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
-                                       <image>
-                                          <Image url="@../images/carta_restaurante_blanco.png" />
-                                       </image></ImageView>
-                                 </graphic></Button>
-                              <Button mnemonicParsing="false" text="Mis pedidos">
-                                 <graphic>
-                                    <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
-                                       <image>
-                                          <Image url="@../images/carrito_compra_blanco.png" />
-                                       </image></ImageView>
-                                 </graphic></Button>
-                              <Button mnemonicParsing="false" text="Mi perfil">
-                                 <graphic>
-                                    <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" />
-                                 </graphic></Button>
-                              <Button mnemonicParsing="false" text="Cerrar sesión">
-                                 <graphic>
-                                    <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
-                                       <image>
-                                          <Image url="@../images/icono-cerrar-sesion-blanco.png" />
-                                       </image>
+                                    <Label styleClass="label-negrita" text="Nuestra carta" />
+                                </children>
+                            </VBox>
+                        </graphic>
+                        <HBox.margin>
+                            <Insets right="15.0" />
+                        </HBox.margin>
+                    </Button>
+                    <Button mnemonicParsing="false" onAction="#onMisPedidosPortadaButtonClick" prefHeight="124.0" prefWidth="95.0">
+                        <graphic>
+                            <VBox alignment="CENTER" prefHeight="0.0" prefWidth="39.0">
+                                <children>
+                                    <ImageView fitHeight="66.0" fitWidth="64.0" pickOnBounds="true" preserveRatio="true">
+                                        <image>
+                                            <Image url="@../images/carrito_granate.png" />
+                                        </image>
                                     </ImageView>
-                                 </graphic></Button>
-                           </children></VBox>
-                     </left>
-                  </BorderPane>
-               </children>
-            </StackPane>
-         </children></VBox>
-      <VBox prefHeight="350.0" prefWidth="340.0">
-         <children>
-            <ImageView fitHeight="150.0" fitWidth="351.0" pickOnBounds="true" preserveRatio="true" />
-            <HBox prefHeight="100.0" prefWidth="200.0">
-               <children>
-                  <VBox prefHeight="200.0" prefWidth="100.0">
-                     <children>
-                        <ImageView fitHeight="80.0" fitWidth="84.0" pickOnBounds="true" preserveRatio="true" />
-                        <Label text="Nuestra carta" />
-                     </children>
-                  </VBox>
-                  <VBox prefHeight="200.0" prefWidth="100.0">
-                     <children>
-                        <ImageView fitHeight="85.0" fitWidth="85.0" pickOnBounds="true" preserveRatio="true" />
-                        <Label text="Mis pedidos" />
-                     </children>
-                  </VBox>
-                  <VBox prefHeight="200.0" prefWidth="100.0">
-                     <children>
-                        <ImageView fitHeight="82.0" fitWidth="93.0" pickOnBounds="true" preserveRatio="true" />
-                        <Label text="Mi perfil" />
-                     </children>
-                  </VBox>
-               </children>
+                                    <Label styleClass="label-negrita" text="Mis pedidos" />
+                                </children>
+                            </VBox>
+                        </graphic>
+                    </Button>
+                    <Button mnemonicParsing="false" onAction="#onMiPerfilPortadaButtonClick" prefHeight="124.0" prefWidth="95.0">
+                        <graphic>
+                            <VBox alignment="CENTER" prefHeight="0.0" prefWidth="0.0">
+                                <children>
+                                    <ImageView fitHeight="66.0" fitWidth="64.0" pickOnBounds="true" preserveRatio="true">
+                                        <image>
+                                            <Image url="@../images/mi_perfil_granate.png" />
+                                        </image>
+                                    </ImageView>
+                                    <Label styleClass="label-negrita" text="Mi perfil" />
+                                </children>
+                            </VBox>
+                        </graphic>
+                        <HBox.margin>
+                            <Insets left="15.0" />
+                        </HBox.margin>
+                    </Button>
+                </children>
             </HBox>
-         </children></VBox>
-   </children>
-</HBox>
+        </children>
+    </VBox>
+
+</AnchorPane>

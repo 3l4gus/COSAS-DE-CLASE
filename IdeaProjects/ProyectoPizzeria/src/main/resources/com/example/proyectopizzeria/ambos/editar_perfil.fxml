@@ -1,34 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="500.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.EditarPerfilController">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="340.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.EditarPerfilController">
    <children>
-      <VBox prefHeight="350.0" prefWidth="160.0" />
       <VBox prefHeight="350.0" prefWidth="340.0">
          <children>
-            <HBox prefHeight="100.0" prefWidth="200.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="59.0" prefWidth="300.0">
                <children>
-                  <ImageView fitHeight="83.0" fitWidth="82.0" pickOnBounds="true" preserveRatio="true" />
-                  <VBox prefHeight="200.0" prefWidth="100.0">
+                  <ImageView fitHeight="49.0" fitWidth="61.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/mi_perfil_granate.png" />
+                     </image>
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin></ImageView>
+                  <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="100.0">
                      <children>
-                        <Label text="Mi perfil" />
-                        <Label text="Edita tus datos" />
+                        <Label styleClass="label-titulo" text="Mi perfil" />
+                        <Label styleClass="label-subtitulo" text="Edita tus datos" />
                      </children>
+                     <HBox.margin>
+                        <Insets left="5.0" />
+                     </HBox.margin>
                   </VBox>
                </children></HBox>
-            <TextField text="Nombre y apellidos" />
-            <TextField text="Nombre de usuario" />
-            <TextField text="Correo electrónico" />
-            <TextField text="Contraseña" />
-            <HBox prefHeight="100.0" prefWidth="200.0">
+            <TextField text="Nombre y apellidos">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin></TextField>
+            <TextField text="Nombre de usuario">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin></TextField>
+            <TextField text="Correo electrónico">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin></TextField>
+            <TextField text="Contraseña">
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin></TextField>
+            <HBox alignment="TOP_CENTER" prefHeight="26.0" prefWidth="300.0">
                <children>
-                  <Button mnemonicParsing="false" onAction="#onGuardarButtonClick" text="Guardar" />
+                  <Button mnemonicParsing="false" onAction="#onGuardarButtonClick" prefHeight="26.0" prefWidth="370.0" styleClass="boton-granate" text="Guardar">
+                     <HBox.margin>
+                        <Insets left="20.0" right="20.0" top="5.0" />
+                     </HBox.margin></Button>
                </children>
             </HBox>
+            <ImageView fitHeight="127.0" fitWidth="340.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/banner_340x113.jpeg" />
+               </image>
+               <VBox.margin>
+                  <Insets top="22.0" />
+               </VBox.margin>
+            </ImageView>
          </children>
+         <HBox.margin>
+            <Insets />
+         </HBox.margin>
       </VBox>
    </children>
 </HBox>

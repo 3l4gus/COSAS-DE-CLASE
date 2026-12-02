@@ -1,28 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox fx:controller="com.example.proyectopizzeria.controllers.GestionClientesController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="600.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="440.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.GestionClientesController">
    <children>
-      <VBox prefHeight="250.0" prefWidth="160.0" />
-      <VBox prefHeight="250.0" prefWidth="340.0">
+      <VBox prefHeight="250.0" prefWidth="440.0">
          <children>
-            <HBox prefHeight="100.0" prefWidth="200.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="58.0" prefWidth="340.0">
                <children>
-                  <ImageView fitHeight="84.0" fitWidth="81.0" pickOnBounds="true" preserveRatio="true" />
-                  <Label text="Listado de clientes" />
+                  <ImageView fitHeight="59.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/clientes_granate.png" />
+                     </image>
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin></ImageView>
+                  <Label styleClass="label-titulo" text="Listado de clientes">
+                     <HBox.margin>
+                        <Insets left="5.0" />
+                     </HBox.margin></Label>
                </children>
             </HBox>
-            <TextField text="Buscar cliente..." />
-            <TableView prefHeight="200.0" prefWidth="200.0">
+            <TextField prefHeight="35.0" prefWidth="294.0" text="Buscar cliente...">
+               <VBox.margin>
+                  <Insets bottom="20.0" left="20.0" right="20.0" />
+               </VBox.margin></TextField>
+            <TableView prefHeight="210.0" prefWidth="400.0">
               <columns>
-                <TableColumn prefWidth="75.0" text="Nombre" />
-                <TableColumn prefWidth="75.0" text="Usuario" />
-                  <TableColumn prefWidth="75.0" text="Correo" />
-                  <TableColumn prefWidth="75.0" text="Acciones" />
+                <TableColumn prefWidth="118.66667175292969" text="Nombre" />
+                <TableColumn prefWidth="81.33334350585938" text="Usuario" />
+                  <TableColumn prefWidth="131.0" text="Correo" />
+                  <TableColumn prefWidth="71.00003051757812" text="Acciones" />
               </columns>
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" />
+               </VBox.margin>
             </TableView>
          </children></VBox>
    </children>

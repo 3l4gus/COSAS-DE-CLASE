@@ -1,25 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox fx:controller="com.example.proyectopizzeria.controllers.TopClientesController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="600.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="440.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.TopClientesController">
    <children>
-      <VBox prefHeight="200.0" prefWidth="160.0" />
-      <VBox prefHeight="260.0" prefWidth="340.0">
+      <VBox prefHeight="260.0" prefWidth="440.0">
          <children>
-            <HBox prefHeight="100.0" prefWidth="200.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="54.0" prefWidth="440.0">
                <children>
-                  <ImageView fitHeight="94.0" fitWidth="96.0" pickOnBounds="true" preserveRatio="true" />
-                  <Label text="Clientes que más compran" />
+                  <ImageView fitHeight="49.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/trofeo_granate.png" />
+                     </image>
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin></ImageView>
+                  <Label styleClass="label-titulo" text="Clientes que más compran">
+                     <HBox.margin>
+                        <Insets left="5.0" />
+                     </HBox.margin></Label>
                </children>
             </HBox>
-            <TableView prefHeight="200.0" prefWidth="200.0">
+            <TableView prefHeight="267.0" prefWidth="400.0">
               <columns>
-                <TableColumn prefWidth="186.33334863185883" text="Cliente" />
-                <TableColumn prefWidth="185.33331807454425" text="Nº de pedidos" />
+                <TableColumn prefWidth="260.00001525878906" text="Cliente" />
+                <TableColumn prefWidth="140.00003051757812" text="Nº de pedidos" />
               </columns>
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin>
             </TableView>
          </children></VBox>
    </children>

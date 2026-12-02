@@ -1,21 +1,22 @@
 package com.example.proyectopizzeria.controllers;
 
 import javafx.event.ActionEvent;
-import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
-import javafx.scene.control.Label;
 import javafx.stage.Stage;
 
 import java.io.IOException;
 
 public class LoginController {
-    public void onEntrarButtonClick(ActionEvent actionEvent) {
+    public void onEntrarButtonClick(ActionEvent actionEvent) throws IOException {
+        cambiarVista(actionEvent, "/com/example/proyectopizzeria/cliente/menu_cliente.fxml",
+                500, 350);
     }
 
     public void onRegistrarseButtonClick(ActionEvent actionEvent) throws IOException {
-        cambiarVista(actionEvent, "/com/example/proyectopizzeria/cliente/registro.fxml", 500, 350);
+        cambiarVista(actionEvent, "/com/example/proyectopizzeria/cliente/registro.fxml",
+                500, 350);
     }
 
     // Método que cambia la vista actual por otra que le indicamos en los parámetros

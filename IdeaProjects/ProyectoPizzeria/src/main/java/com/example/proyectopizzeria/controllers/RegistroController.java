@@ -10,11 +10,13 @@ import java.io.IOException;
 
 public class RegistroController {
     public void onRegistrarseButtonClick(ActionEvent actionEvent) throws IOException {
-        cambiarVista(actionEvent, "/com/example/proyectopizzeria/ambos/login.fxml", 500, 350);
+        cambiarVista(actionEvent, "/com/example/proyectopizzeria/ambos/login.fxml",
+                500, 350);
     }
 
     public void onVolverButtonClick(ActionEvent actionEvent) throws IOException {
-        cambiarVista(actionEvent, "/com/example/proyectopizzeria/ambos/login.fxml", 500, 350);
+        cambiarVista(actionEvent, "/com/example/proyectopizzeria/ambos/login.fxml",
+                500, 350);
     }
 
     // Método que cambia la vista actual por otra que le indicamos en los parámetros

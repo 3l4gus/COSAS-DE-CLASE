@@ -1,21 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<HBox fx:controller="com.example.proyectopizzeria.controllers.PedidosRealizadosController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="600.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="440.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.PedidosRealizadosController">
    <children>
-      <VBox prefHeight="350.0" prefWidth="160.0" />
-      <VBox prefHeight="350.0" prefWidth="340.0">
+      <VBox prefHeight="350.0" prefWidth="440.0">
          <children>
-            <Label text="Mis pedidos" />
-            <TableView prefHeight="200.0" prefWidth="200.0">
+            <HBox alignment="CENTER_LEFT" prefHeight="63.0" prefWidth="440.0">
+               <children>
+                  <ImageView fitHeight="55.0" fitWidth="59.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/carrito_granate.png" />
+                     </image>
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin></ImageView>
+                  <Label styleClass="label-titulo" text="Mis pedidos">
+                     <HBox.margin>
+                        <Insets left="5.0" />
+                     </HBox.margin></Label>
+               </children>
+            </HBox>
+            <TableView prefHeight="258.0" prefWidth="400.0">
               <columns>
-                <TableColumn prefWidth="75.0" text="Fecha" />
-                <TableColumn prefWidth="102.33332061767578" text="Pizza comprada" />
-                  <TableColumn prefWidth="62.6666259765625" text="Precio" />
-                  <TableColumn prefWidth="61.33338928222656" text="Estado" />
+                <TableColumn prefWidth="79.66667175292969" text="Fecha" />
+                <TableColumn prefWidth="146.99996948242188" text="Pizza comprada" />
+                  <TableColumn prefWidth="64.0" text="Precio" />
+                  <TableColumn prefWidth="109.33340454101562" text="Estado" />
               </columns>
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" top="5.0" />
+               </VBox.margin>
             </TableView>
          </children></VBox>
    </children>

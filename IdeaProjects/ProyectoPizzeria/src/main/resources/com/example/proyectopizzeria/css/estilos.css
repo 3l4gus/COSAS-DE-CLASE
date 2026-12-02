@@ -21,6 +21,10 @@
     -fx-text-fill: black;
 }
 
+.label-negrita {
+    -fx-font-weight: bold;
+}
+
 .label-titulo {
     -fx-text-fill: #371d1d;
     -fx-font-weight: bold;
@@ -77,6 +81,8 @@
     -fx-table-cell-border-color: #E0D6B8;
     -fx-background-color: -color-borde, #FFFDF6;
     -fx-background-insets: 0, 1;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
 }
 
 .table-view .column-header-background,

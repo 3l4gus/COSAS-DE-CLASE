@@ -26,11 +26,11 @@
                <font>
                   <Font name="System Bold" size="20.0" />
                </font></Label>
-            <TextField prefHeight="32.0" text="Usuario">
+            <TextField fx:id="txtUsuario" prefHeight="32.0" text="Usuario">
                <VBox.margin>
                   <Insets top="20.0" />
                </VBox.margin></TextField>
-            <TextField prefHeight="32.0" text="Contraseña">
+            <TextField fx:id="txtContrasena" prefHeight="32.0" text="Contraseña">
                <VBox.margin>
                   <Insets top="10.0" />
                </VBox.margin></TextField>

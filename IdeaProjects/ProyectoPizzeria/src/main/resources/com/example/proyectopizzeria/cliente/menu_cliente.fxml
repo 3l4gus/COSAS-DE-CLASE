@@ -4,11 +4,11 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onMouseClicked="#cerrarDrawer" prefHeight="400.0" prefWidth="500.0" styleClass="drawer" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.MenuClienteController">
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="390.0" prefWidth="595.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.MenuClienteController">
          <children>
             <BorderPane prefHeight="200.0" prefWidth="200.0">
                <center>
-                  <StackPane fx:id="contenedorContenido" prefHeight="370.0" prefWidth="500.0" BorderPane.alignment="CENTER" />
+                  <StackPane styleClass="fondo-beige" fx:id="contenedorContenido" prefHeight="350.0" prefWidth="440.0" BorderPane.alignment="CENTER" />
                </center>
                <top>
                   <VBox prefHeight="19.0" prefWidth="600.0" styleClass="drawer" BorderPane.alignment="CENTER">
@@ -25,18 +25,18 @@
                </children></VBox>
                </top>
          <left>
-            <VBox fx:id="drawer" prefHeight="370.0" prefWidth="155.0" BorderPane.alignment="CENTER">
+            <VBox styleClass="drawer" fx:id="drawer" prefHeight="370.0" prefWidth="155.0" BorderPane.alignment="CENTER">
                <children>
                         <HBox alignment="CENTER" prefHeight="80.0" prefWidth="160.0">
                            <children>
-                              <ImageView fitHeight="69.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true">
+                              <ImageView fitHeight="69.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
                                  <image>
                                     <Image url="@../images/pizzeria_olivera.jpg" />
                                  </image>
                               </ImageView>
                            </children>
                         </HBox>
-                        <Button mnemonicParsing="false" text="Inicio">
+                        <Button mnemonicParsing="false" onAction="#irInicio" text="Inicio">
                            <graphic>
                               <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
                                  <image>
@@ -45,7 +45,7 @@
                               </ImageView>
                            </graphic>
                         </Button>
-                        <Button mnemonicParsing="false" text="Carta">
+                        <Button mnemonicParsing="false" onAction="#irCarta" text="Carta">
                            <graphic>
                               <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
                                  <image>
@@ -54,7 +54,7 @@
                               </ImageView>
                            </graphic>
                         </Button>
-                        <Button mnemonicParsing="false" text="Mis pedidos">
+                        <Button mnemonicParsing="false" onAction="#irPedidos" text="Mis pedidos">
                            <graphic>
                               <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
                                  <image>
@@ -63,12 +63,12 @@
                               </ImageView>
                            </graphic>
                         </Button>
-                        <Button mnemonicParsing="false" text="Mi perfil">
+                        <Button mnemonicParsing="false" onAction="#irPerfil" text="Mi perfil">
                            <graphic>
                               <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" />
                            </graphic>
                         </Button>
-                        <Button mnemonicParsing="false" text="Cerrar sesión">
+                        <Button mnemonicParsing="false" onAction="#cerrarSesion" text="Cerrar sesión">
                            <graphic>
                               <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
                                  <image>

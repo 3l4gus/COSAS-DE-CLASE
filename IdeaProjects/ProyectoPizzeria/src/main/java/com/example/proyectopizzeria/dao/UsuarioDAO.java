@@ -1,4 +1,4 @@
 package com.example.proyectopizzeria.dao;
 
-public class ClienteDAO {
+public class UsuarioDAO {
 }

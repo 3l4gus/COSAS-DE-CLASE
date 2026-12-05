@@ -3,10 +3,13 @@ package com.example.proyectopizzeria.controllers;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
 import javafx.scene.Parent;
+import javafx.scene.Scene;
 import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
+import javafx.stage.Stage;
 
 import java.io.IOException;
 
@@ -20,19 +23,13 @@ public class MenuPropietarioController {
     @FXML
     public void initialize(){
         drawer.setVisible(false);
+        cargarVista("/com/example/proyectopizzeria/propietario/inicio_propietario.fxml");
     }
 
     public void mostrarDrawer(ActionEvent actionEvent) {
         boolean mostrar = !drawer.isVisible();
 
         drawer.setVisible(mostrar);
-    }
-
-    public void cerrarDrawer(MouseEvent mouseEvent) {
-        if (drawer.isVisible()) {
-
-            drawer.setVisible(false);
-        }
     }
 
     private void cargarVista(String ruta) {
@@ -45,7 +42,42 @@ public class MenuPropietarioController {
 
             contenedorContenido.getChildren().add(vista);
         } catch (IOException e) {
+            e.printStackTrace();
         }
 
+    }
+
+    public void irInicio(ActionEvent actionEvent) {
+        cargarVista("/com/example/proyectopizzeria/propietario/inicio_propietario.fxml");
+    }
+
+    public void irPizzas(ActionEvent actionEvent) {
+        cargarVista("/com/example/proyectopizzeria/propietario/gestion_pizzas.fxml");
+    }
+
+    public void irClientes(ActionEvent actionEvent) {
+        cargarVista("/com/example/proyectopizzeria/propietario/gestion_clientes.fxml");
+    }
+
+    public void irTopClientes(ActionEvent actionEvent) {
+        cargarVista("/com/example/proyectopizzeria/propietario/top_clientes.fxml");
+    }
+
+    public void irPedidos(ActionEvent actionEvent) {
+        cargarVista("/com/example/proyectopizzeria/propietario/gestion_pedidos.fxml");
+    }
+
+    public void irPerfil(ActionEvent actionEvent) {
+        cargarVista("/com/example/proyectopizzeria/ambos/editar_perfil.fxml");
+    }
+
+    public void cerrarSesion(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/com/example/proyectopizzeria/ambos/login.fxml"));
+        Scene scene = new Scene(fxmlLoader.load(), 500, 350);
+
+        Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+
+        stage.setScene(scene);
+        stage.show();
     }
 }

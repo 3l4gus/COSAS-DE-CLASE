@@ -1,14 +1,19 @@
 package com.example.proyectopizzeria.controllers;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
+import java.awt.*;
 import java.io.IOException;
 
 public class RegistroController {
+    @FXML
+    TextField txtNombre, txtUsuario, txtEmail, txtContrasena, txtConfirmarContrasena;
+
     public void onRegistrarseButtonClick(ActionEvent actionEvent) throws IOException {
         cambiarVista(actionEvent, "/com/example/proyectopizzeria/ambos/login.fxml",
                 500, 350);

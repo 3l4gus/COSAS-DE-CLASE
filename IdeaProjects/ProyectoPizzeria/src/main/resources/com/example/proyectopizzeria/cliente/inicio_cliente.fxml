@@ -15,7 +15,7 @@
             </ImageView>
             <HBox alignment="CENTER" prefHeight="173.0" prefWidth="335.0">
                 <children>
-                    <Button mnemonicParsing="false" onAction="#onNuestraCartaPortadaButtonClick" prefHeight="124.0" prefWidth="120.0">
+                    <Button mnemonicParsing="false" onAction="#onNuestraCartaButtonClick" prefHeight="124.0" prefWidth="120.0">
                         <graphic>
                             <VBox alignment="CENTER" prefHeight="52.0" prefWidth="110.0">
                                 <children>
@@ -32,7 +32,7 @@
                             <Insets right="15.0" />
                         </HBox.margin>
                     </Button>
-                    <Button mnemonicParsing="false" onAction="#onMisPedidosPortadaButtonClick" prefHeight="124.0" prefWidth="120.0">
+                    <Button mnemonicParsing="false" onAction="#onMisPedidosButtonClick" prefHeight="124.0" prefWidth="120.0">
                         <graphic>
                             <VBox alignment="CENTER" prefHeight="0.0" prefWidth="39.0">
                                 <children>
@@ -46,7 +46,7 @@
                             </VBox>
                         </graphic>
                     </Button>
-                    <Button mnemonicParsing="false" onAction="#onMiPerfilPortadaButtonClick" prefHeight="124.0" prefWidth="120.0">
+                    <Button mnemonicParsing="false" onAction="#onMiPerfilButtonClick" prefHeight="124.0" prefWidth="120.0">
                         <graphic>
                             <VBox alignment="CENTER" prefHeight="0.0" prefWidth="0.0">
                                 <children>

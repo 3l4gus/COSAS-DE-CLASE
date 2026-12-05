@@ -13,5 +13,12 @@ import javafx.stage.Stage;
 import java.io.IOException;
 
 public class InicioClienteController {
+    public void onNuestraCartaButtonClick(ActionEvent actionEvent) {
+    }
 
+    public void onMisPedidosButtonClick(ActionEvent actionEvent) {
+    }
+
+    public void onMiPerfilButtonClick(ActionEvent actionEvent) {
+    }
 }

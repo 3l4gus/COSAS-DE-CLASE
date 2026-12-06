@@ -1,5 +1,6 @@
 package com.example.proyectopizzeria.controllers;
 
+import com.example.proyectopizzeria.util.SesionUsuario;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -27,9 +28,7 @@ public class MenuClienteController {
     }
 
     public void mostrarDrawer(ActionEvent actionEvent) {
-        boolean mostrar = !drawer.isVisible();
-
-        drawer.setVisible(mostrar);
+        drawer.setVisible(!drawer.isVisible());
     }
 
     private void cargarVista(String ruta) {
@@ -39,7 +38,6 @@ public class MenuClienteController {
             Parent vista = loader.load();
 
             contenedorContenido.getChildren().clear();
-
             contenedorContenido.getChildren().add(vista);
         } catch (IOException e) {
             e.printStackTrace();
@@ -64,6 +62,8 @@ public class MenuClienteController {
     }
 
     public void cerrarSesion(ActionEvent actionEvent) throws IOException {
+        SesionUsuario.cerrarSesion();
+
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/com/example/proyectopizzeria/ambos/login.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 500, 350);
 

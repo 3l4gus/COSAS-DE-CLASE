@@ -72,19 +72,24 @@
 }
 
 .table-view {
-    -fx-control-inner-background: #FFFDF6;
-    -fx-control-inner-background-alt: #F3ECD8;
-    -fx-table-cell-border-color: #E0D6B8;
-    -fx-background-color: -color-borde, #FFFDF6;
-    -fx-background-insets: 0, 1;
+    -fx-background-color: transparent;
     -fx-background-radius: 15;
     -fx-border-radius: 15;
+    -fx-border-color: -color-borde;
+    -fx-border-width: 1;
 }
 
-.table-view .column-header-background,
-.table-view .column-header,
-.table-view .filler {
+.table-view .column-header-background {
     -fx-background-color: -color-fondo-oscuro;
+    -fx-background-radius: 15 15 0 0;
+    -fx-background-insets: 0;
+}
+
+.table-view .column-header,
+.table-view .filler,
+.table-view .corner {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
 }
 
 .table-view .column-header .label {
@@ -173,4 +178,15 @@
 
 .fondo-beige{
     -fx-background-color: -color-fondo;
+}
+
+.scroll-carta {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.scroll-carta .scroll-bar:vertical {
+    -fx-background-color: transparent;
 }

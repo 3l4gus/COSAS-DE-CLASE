@@ -24,7 +24,7 @@
                      </HBox.margin></Label>
                </children>
             </HBox>
-            <TextField prefHeight="35.0" prefWidth="294.0" text="Buscar cliente...">
+            <TextField prefHeight="35.0" prefWidth="294.0" promptText="Buscar cliente...">
                <VBox.margin>
                   <Insets bottom="20.0" left="20.0" right="20.0" />
                </VBox.margin></TextField>

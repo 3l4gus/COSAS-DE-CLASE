@@ -9,7 +9,7 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 
 public class UsuarioDAO {
-    private ConexionBD conexionBD;
+    private ConexionBD conexionBD = new ConexionBD();
 
     public Usuario consultarPorUsuario(String usuario) throws SQLException {
         return consultarUnDato("usuario", usuario);
@@ -95,5 +95,24 @@ public class UsuarioDAO {
         con.close();
 
         return u;
+    }
+
+    public void modificarUsuario(Usuario u) throws SQLException {
+        String sql = "UPDATE usuarios SET nombre = ?, usuario = ?, email = ?, password = ? WHERE id = ?";
+
+        Connection con = conexionBD.abrirConexion();
+
+        PreparedStatement ps = con.prepareStatement(sql);
+
+        ps.setString(1, u.getNombre());
+        ps.setString(2, u.getUsuario());
+        ps.setString(3, u.getEmail());
+        ps.setString(4, u.getPassword());
+        ps.setInt(5, u.getId());
+
+        ps.executeUpdate();
+
+        ps.close();
+        con.close();
     }
 }

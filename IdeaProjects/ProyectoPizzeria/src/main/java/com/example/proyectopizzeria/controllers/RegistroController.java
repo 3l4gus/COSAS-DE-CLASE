@@ -10,9 +10,9 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.Alert;
+import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
-import java.awt.*;
 import java.io.IOException;
 import java.sql.SQLException;
 
@@ -29,38 +29,14 @@ public class RegistroController {
 
         String error = validarRegistro(nombre, usuario, email, contrasena, confirmar);
 
+        if (error == null) {
+            error = registrar(nombre, usuario, email, contrasena);
+        }
+
         if (error != null) {
             Alertas.mostrar(Alert.AlertType.ERROR, "Error", error);
             return;
         }
-
-        try {
-            UsuarioDAO usuarioDAO = new UsuarioDAO();
-
-            if (usuarioDAO.consultarPorUsuario(usuario) != null) {
-                Alertas.mostrar(Alert.AlertType.ERROR, "Error", "Ya existe un usuario con ese nombre.");
-                return;
-            }
-
-            if (usuarioDAO.consultarPorEmail(email) != null) {
-                Alertas.mostrar(Alert.AlertType.ERROR, "Error", "Ya existe una cuenta con ese correo.");
-                return;
-            }
-
-            Usuario u = new Usuario();
-            u.setNombre(nombre);
-            u.setUsuario(usuario);
-            u.setEmail(email);
-            u.setPassword(contrasena);
-
-            usuarioDAO.registrarUsuario(u);
-
-        } catch (SQLException e) {
-            Alertas.mostrar(Alert.AlertType.ERROR, "Error de base de datos",
-                    "No se ha podido registrar el usuario.");
-            return;
-        }
-
         Alertas.mostrar(Alert.AlertType.INFORMATION, "Registro", "Usuario registrado correctamente.");
 
         cambiarVista(actionEvent);
@@ -89,6 +65,32 @@ public class RegistroController {
             error = "Las contraseñas no coinciden.";
         }
         return error;
+    }
+
+    public String registrar(String nombre, String usuario, String email, String contrasena) {
+        try {
+            UsuarioDAO usuarioDAO = new UsuarioDAO();
+
+            if (usuarioDAO.consultarPorUsuario(usuario) != null) {
+                return "Ya existe un usuario con ese nombre.";
+            }
+
+            if (usuarioDAO.consultarPorEmail(email) != null) {
+                return "Ya existe una cuenta con ese correo.";
+            }
+            Usuario u = new Usuario();
+
+            u.setNombre(nombre);
+            u.setUsuario(usuario);
+            u.setEmail(email);
+            u.setPassword(contrasena);
+
+            usuarioDAO.registrarUsuario(u);
+
+            return null;
+        } catch (SQLException e) {
+            return "No se ha podido registrar el usuario.";
+        }
     }
 
     // Método que cambia la vista actual por otra que le indicamos en los parámetros

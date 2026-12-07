@@ -1,28 +1,33 @@
 package com.example.proyectopizzeria.controllers;
 
-import com.example.proyectopizzeria.util.SesionUsuario;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
+import lombok.Getter;
 
 import java.io.IOException;
 
 public class MenuPropietarioController {
-    @FXML
-    private VBox drawer;
+
+    // Referencia a este menú para que las vistas hijas puedan pedirle que cambie el contenido
+    @Getter
+    private static MenuPropietarioController instancia;
 
     @FXML
-    private StackPane contenedorContenido;
+    VBox drawer;
+
+    @FXML
+    StackPane contenedorContenido;
 
     @FXML
     public void initialize(){
+        instancia = this;
         drawer.setVisible(false);
         cargarVista("/com/example/proyectopizzeria/propietario/inicio_propietario.fxml");
     }
@@ -31,7 +36,7 @@ public class MenuPropietarioController {
         drawer.setVisible(!drawer.isVisible());
     }
 
-    private void cargarVista(String ruta) {
+    public void cargarVista(String ruta) {
 
         try {
             FXMLLoader loader = new FXMLLoader(getClass().getResource(ruta));
@@ -70,7 +75,8 @@ public class MenuPropietarioController {
     }
 
     public void cerrarSesion(ActionEvent actionEvent) throws IOException {
-        SesionUsuario.cerrarSesion();
+        LoginController.cerrarSesion();
+        instancia = null;
 
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/com/example/proyectopizzeria/ambos/login.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 500, 350);

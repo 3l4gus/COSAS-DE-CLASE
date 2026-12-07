@@ -8,5 +8,6 @@ module com.example.proyectopizzeria {
 
     opens com.example.proyectopizzeria to javafx.fxml;
     opens com.example.proyectopizzeria.controllers to javafx.fxml;
+    opens com.example.proyectopizzeria.entity to javafx.base;
     exports com.example.proyectopizzeria;
 }

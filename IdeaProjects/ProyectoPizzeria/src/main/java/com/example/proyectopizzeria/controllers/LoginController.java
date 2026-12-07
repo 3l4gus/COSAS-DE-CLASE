@@ -3,7 +3,6 @@ package com.example.proyectopizzeria.controllers;
 import com.example.proyectopizzeria.dao.UsuarioDAO;
 import com.example.proyectopizzeria.entity.Usuario;
 import com.example.proyectopizzeria.util.Alertas;
-import com.example.proyectopizzeria.util.SesionUsuario;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -12,15 +11,28 @@ import javafx.scene.Scene;
 import javafx.scene.control.Alert;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
+import lombok.Getter;
+import lombok.Setter;
 
 import java.io.IOException;
 import java.sql.SQLException;
 
 public class LoginController {
+
+    @Getter
+    @Setter
+    private static Usuario usuarioActual;
+
+    public static void cerrarSesion() {
+        usuarioActual = null;
+    }
+
     @FXML
     TextField txtUsuario, txtContrasena;
 
-    public void onEntrarButtonClick(ActionEvent actionEvent) throws IOException {
+    private Usuario usuarioLogin;
+
+    public void onEntrarButtonClick(ActionEvent actionEvent) throws IOException, SQLException {
         String usuario = txtUsuario.getText().trim();
         String contrasena = txtContrasena.getText();
 
@@ -29,23 +41,16 @@ public class LoginController {
             return;
         }
 
-        Usuario u = null;
+        String error = login(usuario, contrasena);
 
-        try {
-            u = login(usuario, contrasena);
-        } catch (SQLException e) {
-            Alertas.mostrar(Alert.AlertType.ERROR, "Error de base de datos",
-                    "No se ha podido comprobar el usuario.");
+        if (error != null) {
+            Alertas.mostrar(Alert.AlertType.ERROR, "Error", error);
             return;
         }
 
-        if (u == null) {
-            Alertas.mostrar(Alert.AlertType.ERROR, "Error", "Datos incorrectos.");
-            return;
-        }
-        SesionUsuario.setUsuarioActual(u);
+        setUsuarioActual(usuarioLogin);
 
-        if (u.getTipo().equals("propietario")) {
+        if (usuarioLogin.getTipo().equals("propietario")) {
             cambiarVista(actionEvent, "/com/example/proyectopizzeria/propietario/menu_propietario.fxml",
                     595, 390);
         }else{
@@ -59,9 +64,18 @@ public class LoginController {
                 500, 350);
     }
 
-    public Usuario login(String usuario, String contrasena) throws SQLException {
-        UsuarioDAO usuarioDAO = new UsuarioDAO();
-        return usuarioDAO.comprobarUsuario(usuario, contrasena);
+    public String login(String usuario, String contrasena) {
+        try {
+            UsuarioDAO usuarioDAO = new UsuarioDAO();
+            usuarioLogin = usuarioDAO.comprobarUsuario(usuario, contrasena);
+
+            if (usuarioLogin == null) {
+                return "Usuario o contraseña incorrectos.";
+            }
+            return null;
+        } catch (SQLException e) {
+            return "No se ha podido comprobar el usuario.";
+        }
     }
 
     // Método que cambia la vista actual por otra que le indicamos en los parámetros

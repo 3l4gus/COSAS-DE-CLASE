@@ -8,7 +8,7 @@
          <children>
             <BorderPane prefHeight="200.0" prefWidth="200.0">
                <center>
-                  <StackPane styleClass="fondo-beige" fx:id="contenedorContenido" prefHeight="350.0" prefWidth="440.0" BorderPane.alignment="CENTER" />
+                  <StackPane fx:id="contenedorContenido" prefHeight="350.0" prefWidth="440.0" styleClass="fondo-beige" BorderPane.alignment="CENTER" />
                </center>
                <top>
                   <VBox prefHeight="19.0" prefWidth="600.0" styleClass="drawer" BorderPane.alignment="CENTER">
@@ -25,7 +25,7 @@
                </children></VBox>
                </top>
          <left>
-            <VBox styleClass="drawer" fx:id="drawer" prefHeight="370.0" prefWidth="155.0" BorderPane.alignment="CENTER">
+            <VBox fx:id="drawer" prefHeight="370.0" prefWidth="155.0" styleClass="drawer" BorderPane.alignment="CENTER">
                <children>
                         <HBox alignment="CENTER" prefHeight="80.0" prefWidth="160.0">
                            <children>
@@ -65,7 +65,10 @@
                         </Button>
                         <Button mnemonicParsing="false" onAction="#irPerfil" text="Mi perfil">
                            <graphic>
-                              <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" />
+                              <ImageView fitHeight="20.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/mi_perfil_blanco.png" />
+                           </image></ImageView>
                            </graphic>
                         </Button>
                         <Button mnemonicParsing="false" onAction="#cerrarSesion" text="Cerrar sesión">

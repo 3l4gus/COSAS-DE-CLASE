@@ -6,14 +6,18 @@
 <?import javafx.scene.layout.*?>
 
 <AnchorPane prefHeight="350.0" prefWidth="440.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.InicioClienteController">
-    <VBox prefHeight="350.0" prefWidth="440.0" BorderPane.alignment="CENTER">
+    <VBox alignment="CENTER" prefHeight="350.0" prefWidth="440.0" BorderPane.alignment="CENTER">
         <children>
             <ImageView fitHeight="196.0" fitWidth="440.0" pickOnBounds="true" preserveRatio="true">
                 <image>
                     <Image url="@../images/banner_441x190.jpg" />
                 </image>
             </ImageView>
-            <HBox alignment="CENTER" prefHeight="173.0" prefWidth="335.0">
+         <Label fx:id="lblBienvenida" styleClass="label-negrita" text="Bienvenida">
+            <VBox.margin>
+               <Insets top="4.0" />
+            </VBox.margin></Label>
+            <HBox alignment="TOP_CENTER" prefHeight="173.0" prefWidth="335.0">
                 <children>
                     <Button mnemonicParsing="false" onAction="#onNuestraCartaButtonClick" prefHeight="124.0" prefWidth="120.0">
                         <graphic>
@@ -29,7 +33,7 @@
                             </VBox>
                         </graphic>
                         <HBox.margin>
-                            <Insets right="15.0" />
+                            <Insets right="15.0" top="5.0" />
                         </HBox.margin>
                     </Button>
                     <Button mnemonicParsing="false" onAction="#onMisPedidosButtonClick" prefHeight="124.0" prefWidth="120.0">
@@ -45,6 +49,9 @@
                                 </children>
                             </VBox>
                         </graphic>
+                  <HBox.margin>
+                     <Insets top="5.0" />
+                  </HBox.margin>
                     </Button>
                     <Button mnemonicParsing="false" onAction="#onMiPerfilButtonClick" prefHeight="124.0" prefWidth="120.0">
                         <graphic>
@@ -60,7 +67,7 @@
                             </VBox>
                         </graphic>
                         <HBox.margin>
-                            <Insets left="15.0" />
+                            <Insets left="15.0" top="5.0" />
                         </HBox.margin>
                     </Button>
                 </children>

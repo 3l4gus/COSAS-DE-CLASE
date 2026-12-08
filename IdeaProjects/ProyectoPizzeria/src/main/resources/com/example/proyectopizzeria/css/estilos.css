@@ -169,6 +169,16 @@
     -fx-text-fill: -color-drawer;
 }
 
+.boton-transparente {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.boton-transparente:hover {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
 .vbox-redondos {
     -fx-background-color: -color-fondo-oscuro;
     -fx-background-radius: 4;
@@ -189,4 +199,19 @@
 
 .scroll-carta .scroll-bar:vertical {
     -fx-background-color: transparent;
+}
+
+.combo-estado .list-cell {
+    -fx-background-color: -color-fondo;
+    -fx-text-fill: -color-drawer;
+    -fx-padding: 8;
+}
+
+.combo-estado .list-cell:hover {
+    -fx-background-color: -color-fondo-oscuro;
+}
+
+.combo-estado .list-cell:selected {
+    -fx-background-color: -color-drawer;
+    -fx-text-fill: white;
 }

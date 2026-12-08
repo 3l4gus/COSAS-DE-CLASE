@@ -24,10 +24,11 @@
                      </HBox.margin></Label>
                </children>
             </HBox>
-            <TableView prefHeight="267.0" prefWidth="400.0">
+            <TableView fx:id="tablaTop" prefHeight="267.0" prefWidth="400.0">
               <columns>
-                <TableColumn prefWidth="260.00001525878906" text="Cliente" />
-                <TableColumn prefWidth="140.00003051757812" text="Nº de pedidos" />
+                  <TableColumn fx:id="colTop" prefWidth="75.0" text="Top" />
+                <TableColumn fx:id="colCliente" prefWidth="183.0" text="Cliente" />
+                <TableColumn fx:id="colTotal" prefWidth="136.0" text="Nº de pedidos" />
               </columns>
                <VBox.margin>
                   <Insets left="20.0" right="20.0" top="5.0" />

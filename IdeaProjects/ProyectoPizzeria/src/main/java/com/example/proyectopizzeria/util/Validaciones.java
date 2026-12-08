@@ -28,4 +28,21 @@ public class Validaciones {
         }
         return null;
     }
+
+    public static String validarPrecio(String precioTexto) {
+        if (precioTexto == null || precioTexto.trim().isEmpty()) {
+            return "El precio no puede estar vacío.";
+        }
+
+        try {
+            double precio = Double.parseDouble(precioTexto.trim());
+
+            if (precio <= 0) {
+                return "El precio debe ser mayor que 0.";
+            }
+        } catch (NumberFormatException e) {
+            return "Introduce un precio válido.";
+        }
+        return null;
+    }
 }

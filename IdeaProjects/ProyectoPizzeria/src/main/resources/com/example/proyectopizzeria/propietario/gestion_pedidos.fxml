@@ -24,13 +24,12 @@
                      </HBox.margin></Label>
                </children>
             </HBox>
-            <TableView prefHeight="266.0" prefWidth="400.0">
+            <TableView fx:id="tablaPedidos" prefHeight="266.0" prefWidth="400.0">
               <columns>
-                <TableColumn prefWidth="93.33332824707031" text="Cliente" />
-                <TableColumn prefWidth="79.0" text="Fecha" />
-                  <TableColumn prefWidth="81.0" text="Pizzas" />
-                  <TableColumn prefWidth="78.6666259765625" text="Estado" />
-                  <TableColumn prefWidth="69.0" text="Acciones" />
+                <TableColumn fx:id="colCliente" prefWidth="132.0" text="Cliente" />
+                  <TableColumn fx:id="colImporte" prefWidth="89.0" text="Importe total" />
+                  <TableColumn fx:id="colEstado" prefWidth="115.0" text="Estado" />
+                  <TableColumn fx:id="colAcciones" prefWidth="60.0" text="Acciones" />
               </columns>
                <VBox.margin>
                   <Insets left="20.0" right="20.0" top="5.0" />

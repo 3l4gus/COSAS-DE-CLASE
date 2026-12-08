@@ -7,6 +7,7 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.ArrayList;
 
 public class UsuarioDAO {
     private ConexionBD conexionBD = new ConexionBD();
@@ -109,6 +110,67 @@ public class UsuarioDAO {
         ps.setString(3, u.getEmail());
         ps.setString(4, u.getPassword());
         ps.setInt(5, u.getId());
+
+        ps.executeUpdate();
+
+        ps.close();
+        con.close();
+    }
+
+    public int contarClientes() throws SQLException {
+        String sql = "SELECT COUNT(*) FROM usuarios WHERE tipo = 'cliente' AND activo = TRUE";
+
+        Connection con = conexionBD.abrirConexion();
+
+        PreparedStatement ps = con.prepareStatement(sql);
+
+        ResultSet rs = ps.executeQuery();
+
+        int total = 0;
+
+        if (rs.next()) {
+            total = rs.getInt(1);
+        }
+        ps.close();
+        con.close();
+
+        return total;
+    }
+
+    public ArrayList<Usuario> listarClientes(String filtro) throws SQLException {
+        String sql = "SELECT * FROM usuarios WHERE tipo = 'cliente' AND activo = TRUE "
+                + "AND (nombre LIKE ? OR usuario LIKE ? OR email LIKE ?) ORDER BY nombre";
+
+        ArrayList<Usuario> clientes = new ArrayList<>();
+
+        Connection con = conexionBD.abrirConexion();
+
+        PreparedStatement ps = con.prepareStatement(sql);
+
+        String patronSql = "%" + filtro + "%";
+        ps.setString(1, patronSql);
+        ps.setString(2, patronSql);
+        ps.setString(3, patronSql);
+
+        ResultSet rs = ps.executeQuery();
+
+        while (rs.next()) {
+            clientes.add(crearUsuario(rs));
+        }
+        ps.close();
+        con.close();
+
+        return clientes;
+    }
+
+    public void darDeBaja(int id) throws SQLException {
+        String sql = "UPDATE usuarios SET activo = FALSE WHERE id = ? AND tipo = 'cliente'";
+
+        Connection con = conexionBD.abrirConexion();
+
+        PreparedStatement ps = con.prepareStatement(sql);
+
+        ps.setInt(1, id);
 
         ps.executeUpdate();
 

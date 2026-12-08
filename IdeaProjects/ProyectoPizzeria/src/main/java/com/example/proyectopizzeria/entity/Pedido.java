@@ -18,16 +18,4 @@ public class Pedido {
     private String estado;
     private String nombreCliente;
     private String nombrePizza;
-
-    public String getPrecioTexto() {
-        return String.format("%.2f €", precio);
-    }
-
-    public String getImporteTexto() {
-        return String.format("%.2f €", importe);
-    }
-
-    public String getPizzasTexto() {
-        return nombrePizza + " x" + cantidad;
-    }
 }

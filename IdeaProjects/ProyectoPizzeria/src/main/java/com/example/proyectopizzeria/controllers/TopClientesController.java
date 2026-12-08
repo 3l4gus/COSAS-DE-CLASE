@@ -22,12 +22,16 @@ public class TopClientesController {
     @FXML
     TableColumn<TopCliente, String> colCliente;
 
+    // Método que se ejecuta al cargar la vista
     @FXML
     public void initialize() {
+
+        // Indicamos qué atributo de TopCliente muestra cada columna
         colTop.setCellValueFactory(new PropertyValueFactory<>("posicion"));
         colCliente.setCellValueFactory(new PropertyValueFactory<>("nombre"));
         colTotal.setCellValueFactory(new PropertyValueFactory<>("totalPizzas"));
 
+        // Cargamos la tabla al abrir la vista, si hay error mostrará una ventana emergente
         String error = cargarTop();
 
         if (error != null) {
@@ -35,6 +39,8 @@ public class TopClientesController {
         }
     }
 
+    // Método que carga en la tabla los 5 clientes que más pizzas han comprado y devuelve
+    // un String error si no se han podido cargar
     public String cargarTop() {
         try {
             PedidoDAO pedidoDAO = new PedidoDAO();

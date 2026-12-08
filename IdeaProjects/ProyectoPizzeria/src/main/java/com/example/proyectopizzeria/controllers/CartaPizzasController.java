@@ -19,11 +19,15 @@ import javafx.scene.layout.VBox;
 import java.sql.SQLException;
 
 public class CartaPizzasController {
+
     @FXML
     private FlowPane contenedorPizzas;
 
+    // Método que se ejecuta al cargar la vista
     @FXML
     public void initialize() {
+
+        // Cargamos las pizzas al abrir la vista, si hay error mostrará una ventana emergente
         String error = cargarPizzas();
 
         if (error != null) {
@@ -31,6 +35,8 @@ public class CartaPizzasController {
         }
     }
 
+    // Método que añade al contenedor una tarjeta por cada pizza activa y devuelve un
+    // String error si no se han podido cargar
     private String cargarPizzas() {
         try {
             PizzaDAO pizzaDAO = new PizzaDAO();
@@ -44,7 +50,10 @@ public class CartaPizzasController {
         }
     }
 
+    // Método que crea la tarjeta de una pizza con su imagen, nombre, precio y botón de comprar
     public VBox crearTarjetaPizza(Pizza pizza) {
+
+        // Imagen de la pizza, que se busca en la carpeta de imágenes con el nombre guardado en la base de datos
         ImageView imagen = new ImageView(
                 new Image(getClass().getResourceAsStream("/com/example/proyectopizzeria/images/" + pizza.getImagen()))
         );
@@ -57,10 +66,12 @@ public class CartaPizzasController {
 
         Label lblPrecio = new Label(pizza.getPrecioTexto());
 
+        // Botón que, al pulsarlo, lanza la compra de esta pizza
         Button btnComprar = new Button("Comprar");
         btnComprar.getStyleClass().add("boton-granate");
         btnComprar.setOnAction(actionEvent -> comprar(pizza));
 
+        // Colocamos todos los elementos uno debajo de otro dentro de la tarjeta
         VBox tarjeta = new VBox(5, imagen, lblNombre, lblPrecio, btnComprar);
         tarjeta.setAlignment(Pos.CENTER);
         tarjeta.setPadding(new Insets(20));
@@ -70,10 +81,15 @@ public class CartaPizzasController {
         return tarjeta;
     }
 
+    // Método que realiza la compra de una pizza tras pedir confirmación
     public void comprar(Pizza pizza) {
+
+        // Pedimos confirmación, si el usuario cancela no se hace nada
         if (!Alertas.confirmar("Confirmar pedido", "¿Quieres confirmar la compra de esta pizza?")) {
             return;
         }
+
+        // Guardamos el pedido en la base de datos, si hay error mostrará una ventana emergente
         String error = guardarPedido(pizza);
 
         if (error != null) {
@@ -85,7 +101,11 @@ public class CartaPizzasController {
                 "Tu pedido de " + pizza.getNombre() + " se ha registrado correctamente.");
     }
 
+    // Método que guarda en la base de datos un pedido de una pizza para el cliente que ha
+    // iniciado sesión. Devuelve un String error si no se ha podido guardar
     private String guardarPedido(Pizza pizza) {
+
+        // Creamos el pedido con el cliente, la pizza, la cantidad y el precio
         Pedido pedido = new Pedido();
 
         pedido.setIdUsuario(LoginController.getUsuarioActual().getId());

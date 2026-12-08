@@ -36,7 +36,7 @@
       </TextField>
       <HBox prefHeight="25.0" prefWidth="200.0">
          <children>
-            <TextField fx:id="txtImagen" prefWidth="350.0" promptText="URL de imágen" />
+            <TextField fx:id="txtImagen" prefWidth="350.0" promptText="URL de imagen (formato &quot;*.png/jpg&quot;)" />
             <Button mnemonicParsing="false" onAction="#elegirImagen" prefWidth="50.0" styleClass="boton-granate">
                <graphic>
                   <ImageView fitHeight="150.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">

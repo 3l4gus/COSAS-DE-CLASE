@@ -19,13 +19,17 @@ public class PedidosRealizadosController {
     @FXML
     TableColumn<Pedido, String> colFecha, colPizza, colPrecio, colEstado;
 
+    // Método que se ejecuta al cargar la vista
     @FXML
     public void initialize() {
+
+        // Indicamos qué atributo de Pedido muestra cada columna
         colFecha.setCellValueFactory(new PropertyValueFactory<>("fecha"));
         colPizza.setCellValueFactory(new PropertyValueFactory<>("nombrePizza"));
         colPrecio.setCellValueFactory(new PropertyValueFactory<>("precioTexto"));
         colEstado.setCellValueFactory(new PropertyValueFactory<>("estado"));
 
+        // Cargamos la tabla al abrir la vista, si hay error mostrará una ventana emergente
         String error = cargarPedidos();
 
         if (error != null) {
@@ -33,6 +37,8 @@ public class PedidosRealizadosController {
         }
     }
 
+    // Método que carga en la tabla los pedidos del cliente que ha iniciado sesión y devuelve
+    // un String error si no se han podido cargar
     private String cargarPedidos() {
         try {
             PedidoDAO pedidoDAO = new PedidoDAO();

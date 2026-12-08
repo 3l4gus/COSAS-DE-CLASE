@@ -15,15 +15,8 @@ public class Pizza {
     private String imagen;
     private boolean activa;
 
+    // Método que devuelve el precio con 2 decimales y el símbolo del euro, para mostrarlo en la tabla
     public String getPrecioTexto() {
         return String.format("%.2f €", precio);
-    }
-
-    public String getDisponibilidad() {
-        if(activa)
-            return "Disponible";
-        else{
-            return "No disponible";
-        }
     }
 }

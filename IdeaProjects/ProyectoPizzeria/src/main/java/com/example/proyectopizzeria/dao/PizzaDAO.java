@@ -10,8 +10,11 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 
 public class PizzaDAO {
+
+    // Objeto utilizado para abrir conexiones con la base de datos
     private ConexionBD conexionBD = new ConexionBD();
 
+    // Método que ejecuta la consulta que le pasamos y devuelve las pizzas que encuentra.
     public ArrayList<Pizza> listar(String sql) throws SQLException {
         ArrayList<Pizza> pizzas = new ArrayList<>();
 
@@ -21,6 +24,7 @@ public class PizzaDAO {
 
         ResultSet rs = ps.executeQuery();
 
+        // Creamos una pizza por cada fila del resultado y la añadimos a la lista
         while (rs.next()) {
             Pizza p = new Pizza();
 
@@ -39,14 +43,17 @@ public class PizzaDAO {
         return pizzas;
     }
 
+    // Método que devuelve todas las pizzas, estén activas o no, ordenadas por nombre
     public ArrayList<Pizza> listarTodas() throws SQLException {
         return listar("SELECT * FROM pizzas ORDER BY nombre");
     }
 
+    // Método que devuelve solo las pizzas activas, ordenadas por nombre
     public ArrayList<Pizza> listarActivas() throws SQLException {
         return listar("SELECT * FROM pizzas WHERE activa = TRUE ORDER BY nombre");
     }
 
+    // Método que devuelve el número de pizzas activas
     public int contarActivas() throws SQLException {
         String sql = "SELECT COUNT(*) FROM pizzas WHERE activa = TRUE";
 
@@ -67,6 +74,7 @@ public class PizzaDAO {
         return total;
     }
 
+    // Método que guarda una nueva pizza en la base de datos
     public void insertar(Pizza p) throws SQLException {
         String sql = "INSERT INTO pizzas (nombre, descripcion, precio, imagen, activa) VALUES (?, ?, ?, ?, ?)";
 
@@ -86,6 +94,7 @@ public class PizzaDAO {
         con.close();
     }
 
+    // Método que actualiza todos los datos de una pizza que ya existe, buscándola por su id
     public void modificar(Pizza p) throws SQLException {
         String sql = "UPDATE pizzas SET nombre = ?, descripcion = ?, precio = ?, imagen = ?, activa = ? WHERE id = ?";
 
@@ -106,6 +115,7 @@ public class PizzaDAO {
         con.close();
     }
 
+    // Método que da de baja una pizza (no se borra de la base de datos, solo se marca como no activa)
     public void darDeBaja(int id) throws SQLException {
         String sql = "UPDATE pizzas SET activa = FALSE WHERE id = ?";
 

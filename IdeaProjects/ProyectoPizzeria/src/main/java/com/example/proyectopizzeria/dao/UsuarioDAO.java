@@ -10,16 +10,21 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 
 public class UsuarioDAO {
+
+    // Objeto utilizado para abrir conexiones con la base de datos
     private ConexionBD conexionBD = new ConexionBD();
 
+    // Método que devuelve el usuario con ese nombre de usuario, o null si no existe
     public Usuario consultarPorUsuario(String usuario) throws SQLException {
         return consultarUnDato("usuario", usuario);
     }
 
+    // Método que devuelve el usuario con ese correo, o null si no existe
     public Usuario consultarPorEmail(String email) throws SQLException {
         return consultarUnDato("email", email);
     }
 
+    // Método que busca un usuario por la columna que le indicamos
     public Usuario consultarUnDato(String columna, String dato) throws SQLException {
         String sql = "SELECT * FROM usuarios WHERE " + columna + " = ?";
 
@@ -31,6 +36,7 @@ public class UsuarioDAO {
 
         ResultSet rs = ps.executeQuery();
 
+        // Si hay resultado creamos el usuario, si no se devolverá null
         Usuario u = null;
 
         if (rs.next()) {
@@ -42,6 +48,7 @@ public class UsuarioDAO {
         return u;
     }
 
+    // Método que guarda un nuevo usuario en la base de datos. Siempre se registra como cliente y activo
     public void registrarUsuario(Usuario u) throws SQLException {
         String sql = "INSERT INTO usuarios (nombre, usuario, email, password, tipo, activo) "
                 + "VALUES (?, ?, ?, ?, 'cliente', TRUE)";
@@ -61,6 +68,7 @@ public class UsuarioDAO {
         con.close();
     }
 
+    // Método que crea un Usuario a partir de la fila actual de un ResultSet
     public Usuario crearUsuario(ResultSet rs) throws SQLException {
         Usuario u = new Usuario();
 
@@ -75,6 +83,8 @@ public class UsuarioDAO {
         return u;
     }
 
+    // Método que devuelve el usuario si el usuario y la contraseña son correctos y está dado de alta,
+    // o null si no. BINARY hace que la contraseña distinga entre mayúsculas y minúsculas
     public Usuario comprobarUsuario(String usuario, String contrasena) throws SQLException {
         String sql = "SELECT * FROM usuarios WHERE usuario = ? AND BINARY password = ? AND activo = TRUE";
 
@@ -98,6 +108,7 @@ public class UsuarioDAO {
         return u;
     }
 
+    // Método que actualiza el nombre, usuario, correo y contraseña de un usuario
     public void modificarUsuario(Usuario u) throws SQLException {
         String sql = "UPDATE usuarios SET nombre = ?, usuario = ?, email = ?, password = ? WHERE id = ?";
 
@@ -117,6 +128,7 @@ public class UsuarioDAO {
         con.close();
     }
 
+    // Método que devuelve el número de clientes que están dados de alta
     public int contarClientes() throws SQLException {
         String sql = "SELECT COUNT(*) FROM usuarios WHERE tipo = 'cliente' AND activo = TRUE";
 
@@ -137,6 +149,8 @@ public class UsuarioDAO {
         return total;
     }
 
+    // Método que devuelve los clientes dados de alta cuyo nombre, usuario o correo contienen el
+    // texto del filtro, ordenados por nombre
     public ArrayList<Usuario> listarClientes(String filtro) throws SQLException {
         String sql = "SELECT * FROM usuarios WHERE tipo = 'cliente' AND activo = TRUE "
                 + "AND (nombre LIKE ? OR usuario LIKE ? OR email LIKE ?) ORDER BY nombre";
@@ -154,6 +168,7 @@ public class UsuarioDAO {
 
         ResultSet rs = ps.executeQuery();
 
+        // Añadimos a la lista cada cliente encontrado
         while (rs.next()) {
             clientes.add(crearUsuario(rs));
         }
@@ -163,6 +178,8 @@ public class UsuarioDAO {
         return clientes;
     }
 
+    // Método que da de baja a un cliente (no se borra de la base de datos, solo se marca como
+    // no activo). Se comprueba el tipo para que no se pueda dar de baja a un propietario
     public void darDeBaja(int id) throws SQLException {
         String sql = "UPDATE usuarios SET activo = FALSE WHERE id = ? AND tipo = 'cliente'";
 

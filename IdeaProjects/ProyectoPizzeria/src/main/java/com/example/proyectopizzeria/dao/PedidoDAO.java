@@ -11,8 +11,12 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 
 public class PedidoDAO {
+
+    // Objeto utilizado para abrir conexiones con la base de datos
     private ConexionBD conexionBD = new ConexionBD();
 
+    // Método que guarda un nuevo pedido en la base de datos. La fecha la pone la propia base
+    // de datos (NOW()) y el estado inicial siempre es "Pendiente"
     public void insertar(Pedido p) throws SQLException {
         String sql = "INSERT INTO pedidos (id_usuario, id_pizza, fecha, cantidad, precio, importe, estado) "
                 + "VALUES (?, ?, NOW(), ?, ?, ?, 'Pendiente')";
@@ -33,6 +37,7 @@ public class PedidoDAO {
         con.close();
     }
 
+    // Método que cambia el estado de un pedido, buscándolo por su id
     public void actualizarEstado(int idPedido, String estado) throws SQLException {
         String sql = "UPDATE pedidos SET estado = ? WHERE id = ?";
 
@@ -49,10 +54,10 @@ public class PedidoDAO {
         con.close();
     }
 
+    // Método que devuelve los pedidos de un cliente, del más reciente al más antiguo. Con el JOIN
+    // obtenemos también el nombre de la pizza para mostrarlo en la tabla
     public ArrayList<Pedido> listarPorUsuario(int idUsuario) throws SQLException {
-
-        String sql = "SELECT p.*, pz.nombre "
-                + "FROM pedidos p JOIN pizzas pz ON pz.id = p.id_pizza "
+        String sql = "SELECT p.*, pz.nombre FROM pedidos p JOIN pizzas pz ON pz.id = p.id_pizza "
                 + "WHERE p.id_usuario = ? ORDER BY p.fecha DESC";
 
         ArrayList<Pedido> pedidos = new ArrayList<>();
@@ -65,6 +70,7 @@ public class PedidoDAO {
 
         ResultSet rs = ps.executeQuery();
 
+        // Creamos un pedido por cada fila, le añadimos el nombre de la pizza y lo guardamos en la lista
         while (rs.next()) {
             Pedido p = crearPedido(rs);
             p.setNombrePizza(rs.getString("nombre"));
@@ -76,6 +82,7 @@ public class PedidoDAO {
         return pedidos;
     }
 
+    // Método que devuelve el número total de pedidos realizados
     public int contarPedidos() throws SQLException {
         String sql = "SELECT COUNT(*) FROM pedidos";
 
@@ -96,6 +103,7 @@ public class PedidoDAO {
         return total;
     }
 
+    // Método que devuelve el dinero total ingresado, sumando el importe de todos los pedidos
     public double totalIngresos() throws SQLException {
         String sql = "SELECT SUM(importe) FROM pedidos";
 
@@ -116,6 +124,8 @@ public class PedidoDAO {
         return total;
     }
 
+    // Método que devuelve los 5 clientes que más pizzas han comprado, de mayor a menor. Agrupamos
+    // los pedidos por cliente y sumamos las cantidades
     public ArrayList<TopCliente> top5Clientes() throws SQLException {
         String sql = "SELECT u.nombre, SUM(p.cantidad) AS total "
                 + "FROM pedidos p JOIN usuarios u ON u.id = p.id_usuario "
@@ -129,6 +139,7 @@ public class PedidoDAO {
 
         ResultSet rs = ps.executeQuery();
 
+        // La posición empieza en 1 y aumenta con cada fila
         int posicion = 1;
 
         while (rs.next()) {
@@ -141,6 +152,8 @@ public class PedidoDAO {
         return top;
     }
 
+    // Método que devuelve todos los pedidos, del más reciente al más antiguo. Con el JOIN
+    // obtenemos también el nombre del cliente para mostrarlo en la tabla
     public ArrayList<Pedido> listarTodos() throws SQLException {
         String sql = "SELECT p.*, u.nombre AS nombre_cliente "
                 + "FROM pedidos p "
@@ -155,6 +168,7 @@ public class PedidoDAO {
 
         ResultSet rs = ps.executeQuery();
 
+        // Creamos un pedido por cada fila, le añadimos el nombre del cliente y lo guardamos en la lista
         while (rs.next()) {
             Pedido p = crearPedido(rs);
             p.setNombreCliente(rs.getString("nombre_cliente"));
@@ -166,6 +180,7 @@ public class PedidoDAO {
         return pedidos;
     }
 
+    // Método que crea un Pedido a partir de la fila actual de un ResultSet
     public Pedido crearPedido(ResultSet rs) throws SQLException {
         Pedido p = new Pedido();
 

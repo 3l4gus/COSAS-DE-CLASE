@@ -36,7 +36,7 @@
                            <image>
                               <Image url="@../images/slice_pizza_granate.png" />
                            </image></ImageView>
-                        <Label styleClass="label-titulo" text="0">
+                        <Label fx:id="lblPizzas" styleClass="label-titulo" text="0">
                            <VBox.margin>
                               <Insets top="5.0" />
                            </VBox.margin></Label>
@@ -52,7 +52,7 @@
                            <image>
                               <Image url="@../images/clientes_granate.png" />
                            </image></ImageView>
-                        <Label styleClass="label-titulo" text="0">
+                        <Label fx:id="lblClientes" styleClass="label-titulo" text="0">
                            <VBox.margin>
                               <Insets top="15.0" />
                            </VBox.margin></Label>
@@ -68,7 +68,7 @@
                            <image>
                               <Image url="@../images/carrito_granate.png" />
                            </image></ImageView>
-                        <Label styleClass="label-titulo" text="0">
+                        <Label fx:id="lblPedidos" styleClass="label-titulo" text="0">
                            <VBox.margin>
                               <Insets top="9.0" />
                            </VBox.margin></Label>
@@ -84,7 +84,7 @@
                            <image>
                               <Image url="@../images/monedas.png" />
                            </image></ImageView>
-                        <Label styleClass="label-titulo" text="0 €">
+                        <Label fx:id="lblDinero" styleClass="label-titulo" text="0 €">
                            <VBox.margin>
                               <Insets top="7.0" />
                            </VBox.margin></Label>

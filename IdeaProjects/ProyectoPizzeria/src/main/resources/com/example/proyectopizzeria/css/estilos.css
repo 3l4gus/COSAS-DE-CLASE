@@ -1,14 +1,12 @@
-/* ================= COLORES ================= */
 .root {
     -color-drawer: #700203;
-    -color-fondo: #F7F2E4;          /* beige clarito */
-    -color-fondo-oscuro: #EBE3CC;   /* beige un poco más oscuro (botones, cabeceras) */
+    -color-fondo: #F7F2E4;
+    -color-fondo-oscuro: #EBE3CC;
     -color-borde: #CDBF9A;
 
     -fx-background-color: -color-fondo;
     -fx-font-family: "Segoe UI", Arial, sans-serif;
 
-    /* Colores de selección y foco de JavaFX adaptados a la paleta */
     -fx-accent: -color-drawer;
     -fx-focus-color: -color-drawer;
     -fx-faint-focus-color: transparent;
@@ -16,7 +14,6 @@
     -fx-selection-bar-non-focused: #E6DCC0;
 }
 
-/* ================= GENERAL (letras negras) ================= */
 .label {
     -fx-text-fill: black;
 }
@@ -74,21 +71,25 @@
     -fx-text-fill: white;
 }
 
-/* ================= TABLAS ================= */
 .table-view {
-    -fx-control-inner-background: #FFFDF6;
-    -fx-control-inner-background-alt: #F3ECD8;
-    -fx-table-cell-border-color: #E0D6B8;
-    -fx-background-color: -color-borde, #FFFDF6;
-    -fx-background-insets: 0, 1;
+    -fx-background-color: transparent;
     -fx-background-radius: 15;
     -fx-border-radius: 15;
+    -fx-border-color: -color-borde;
+    -fx-border-width: 1;
 }
 
-.table-view .column-header-background,
-.table-view .column-header,
-.table-view .filler {
+.table-view .column-header-background {
     -fx-background-color: -color-fondo-oscuro;
+    -fx-background-radius: 15 15 0 0;
+    -fx-background-insets: 0;
+}
+
+.table-view .column-header,
+.table-view .filler,
+.table-view .corner {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
 }
 
 .table-view .column-header .label {
@@ -100,7 +101,6 @@
     -fx-text-fill: black;
 }
 
-/* ================= DRAWER (fondo granate, letras blancas) ================= */
 .drawer {
     -fx-background-color: -color-drawer;
 }
@@ -129,7 +129,6 @@
     -fx-background-color: rgba(255, 255, 255, 0.30);
 }
 
-/* Botón principal: granate con letras blancas */
 .boton-granate {
     -fx-background-color: -color-drawer;
     -fx-text-fill: white;
@@ -141,16 +140,15 @@
 }
 
 .boton-granate:hover {
-    -fx-background-color: #9B1B1B; /* granate un poco más claro */
+    -fx-background-color: #9B1B1B;
     -fx-text-fill: white;
 }
 
 .boton-granate:pressed {
-    -fx-background-color: #6B0000; /* granate más oscuro */
+    -fx-background-color: #6B0000;
     -fx-text-fill: white;
 }
 
-/* Botón secundario: beige con letras granates */
 .boton-beige {
     -fx-background-color: -color-fondo;
     -fx-text-fill: -color-drawer;
@@ -171,9 +169,49 @@
     -fx-text-fill: -color-drawer;
 }
 
+.boton-transparente {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.boton-transparente:hover {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
 .vbox-redondos {
     -fx-background-color: -color-fondo-oscuro;
     -fx-background-radius: 4;
     -fx-border-color: -color-borde;
     -fx-border-radius: 4;
+}
+
+.fondo-beige{
+    -fx-background-color: -color-fondo;
+}
+
+.scroll-carta {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.scroll-carta .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.combo-estado .list-cell {
+    -fx-background-color: -color-fondo;
+    -fx-text-fill: -color-drawer;
+    -fx-padding: 8;
+}
+
+.combo-estado .list-cell:hover {
+    -fx-background-color: -color-fondo-oscuro;
+}
+
+.combo-estado .list-cell:selected {
+    -fx-background-color: -color-drawer;
+    -fx-text-fill: white;
 }

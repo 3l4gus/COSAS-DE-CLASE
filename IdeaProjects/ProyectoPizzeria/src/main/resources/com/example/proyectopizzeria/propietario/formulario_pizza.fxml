@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="440.0" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzeria.controllers.FormularioPizzaController">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="59.0" prefWidth="200.0">
+         <children>
+            <ImageView fitHeight="54.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/slice_pizza_granate.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="10.0" right="5.0" />
+               </HBox.margin></ImageView>
+            <Label styleClass="label-titulo" text="Formulario" />
+         </children>
+      </HBox>
+      <TextField fx:id="txtNombre" promptText="Nombre">
+         <VBox.margin>
+            <Insets left="20.0" right="20.0" top="5.0" />
+         </VBox.margin>
+      </TextField>
+      <TextField fx:id="txtDescripcion" promptText="Descripción">
+         <VBox.margin>
+            <Insets left="20.0" right="20.0" top="5.0" />
+         </VBox.margin>
+      </TextField>
+      <TextField fx:id="txtPrecio" promptText="Precio">
+         <VBox.margin>
+            <Insets left="20.0" right="20.0" top="5.0" />
+         </VBox.margin>
+      </TextField>
+      <HBox prefHeight="25.0" prefWidth="200.0">
+         <children>
+            <TextField fx:id="txtImagen" prefWidth="350.0" promptText="URL de imagen (formato &quot;*.png/jpg&quot;)" />
+            <Button mnemonicParsing="false" onAction="#elegirImagen" prefWidth="50.0" styleClass="boton-granate">
+               <graphic>
+                  <ImageView fitHeight="150.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/tres_lineas_blancas_redondeadas.png" />
+                     </image></ImageView>
+               </graphic></Button>
+         </children>
+         <VBox.margin>
+            <Insets left="20.0" top="5.0" />
+         </VBox.margin>
+      </HBox>
+      <HBox alignment="BOTTOM_CENTER" prefHeight="40.0" prefWidth="200.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#onGuardarButtonClick" prefWidth="130.0" styleClass="boton-granate" text="Guardar">
+               <HBox.margin>
+                  <Insets right="30.0" />
+               </HBox.margin></Button>
+            <Button mnemonicParsing="false" onAction="#onCancelarButtonClick" prefWidth="130.0" styleClass="boton-beige" text="Cancelar" />
+         </children></HBox>
+      <ImageView fitHeight="127.0" fitWidth="440.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/banner_440x113.jpg" />
+         </image>
+         <VBox.margin>
+            <Insets top="22.0" />
+         </VBox.margin></ImageView>
+   </children>
+</VBox>

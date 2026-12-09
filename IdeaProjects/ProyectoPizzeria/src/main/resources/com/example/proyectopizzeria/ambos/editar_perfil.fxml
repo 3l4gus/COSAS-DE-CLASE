@@ -28,19 +28,19 @@
                      </HBox.margin>
                   </VBox>
                </children></HBox>
-            <TextField text="Nombre y apellidos">
+            <TextField fx:id="txtNombre" promptText="Nombre y apellidos">
                <VBox.margin>
                   <Insets left="20.0" right="20.0" top="5.0" />
                </VBox.margin></TextField>
-            <TextField text="Nombre de usuario">
+            <TextField fx:id="txtUsuario" promptText="Nombre de usuario">
                <VBox.margin>
                   <Insets left="20.0" right="20.0" top="5.0" />
                </VBox.margin></TextField>
-            <TextField text="Correo electrónico">
+            <TextField fx:id="txtEmail" promptText="Correo electrónico">
                <VBox.margin>
                   <Insets left="20.0" right="20.0" top="5.0" />
                </VBox.margin></TextField>
-            <TextField text="Contraseña">
+            <TextField fx:id="txtContrasena" promptText="Contraseña">
                <VBox.margin>
                   <Insets left="20.0" right="20.0" top="5.0" />
                </VBox.margin></TextField>

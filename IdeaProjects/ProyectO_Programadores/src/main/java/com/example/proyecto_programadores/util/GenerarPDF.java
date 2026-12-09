@@ -27,6 +27,7 @@ public class GenerarPDF {
 
         // Abrimos el documento y le añadimos un título
         doc.open();
+        doc.add(new Paragraph("\n\n"));
         doc.add(new Paragraph("Listado de Programadores"));
         doc.add(new Paragraph("\n\n"));
 

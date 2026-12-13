@@ -24,7 +24,7 @@
                      </HBox.margin></Label>
                </children>
             </HBox>
-            <TableView fx:id="tablaTop" prefHeight="267.0" prefWidth="400.0">
+            <TableView fx:id="tablaTop" fixedCellSize="48.0" prefHeight="267.0" prefWidth="400.0">
               <columns>
                   <TableColumn fx:id="colTop" prefWidth="75.0" text="Top" />
                 <TableColumn fx:id="colCliente" prefWidth="183.0" text="Cliente" />

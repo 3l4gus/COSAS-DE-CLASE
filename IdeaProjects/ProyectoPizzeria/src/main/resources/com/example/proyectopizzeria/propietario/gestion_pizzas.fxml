@@ -36,8 +36,8 @@
          <columns>
             <TableColumn fx:id="colNombre" prefWidth="124.0" text="Nombre" />
             <TableColumn fx:id="colPrecio" prefWidth="67.0" text="Precio" />
-            <TableColumn fx:id="colStock" prefWidth="82.0" text="Stock" />
-            <TableColumn fx:id="colAcciones" maxWidth="126.0" prefWidth="97.0" text="Acciones" />
+            <TableColumn fx:id="colDisponibilidad" prefWidth="98.0" text="Disponibilidad" />
+            <TableColumn fx:id="colAcciones" maxWidth="126.0" prefWidth="81.0" text="Acciones" />
          </columns>
          <VBox.margin>
             <Insets left="20.0" right="20.0" top="5.0" />

@@ -19,7 +19,7 @@ public class GestionPizzasController {
     private TableView<Pizza> tablaPizzas;
 
     @FXML
-    private TableColumn<Pizza, String> colNombre, colPrecio, colStock;
+    private TableColumn<Pizza, String> colNombre, colPrecio, colDisponibilidad;
 
     @FXML
     private TableColumn<Pizza, Void> colAcciones;
@@ -31,7 +31,7 @@ public class GestionPizzasController {
         // Indicamos qué atributo de Pizza muestra cada columna
         colNombre.setCellValueFactory(new PropertyValueFactory<>("nombre"));
         colPrecio.setCellValueFactory(new PropertyValueFactory<>("precioTexto"));
-        colStock.setCellValueFactory(new PropertyValueFactory<>("disponibilidad"));
+        colDisponibilidad.setCellValueFactory(new PropertyValueFactory<>("disponibilidad"));
 
         // Creamos la celda de la columna de acciones, que mostrará un botón para modificar
         // la pizza y otro para darla de baja

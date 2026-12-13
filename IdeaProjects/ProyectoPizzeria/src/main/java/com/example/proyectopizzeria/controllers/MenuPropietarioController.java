@@ -31,7 +31,7 @@ public class MenuPropietarioController {
 
         // Guardamos este menú en la referencia, ocultamos el drawer y mostramos la vista de inicio
         instancia = this;
-        drawer.setVisible(false);
+        drawer.setVisible(true);
         cargarVista("/com/example/proyectopizzeria/propietario/inicio_propietario.fxml");
     }
 

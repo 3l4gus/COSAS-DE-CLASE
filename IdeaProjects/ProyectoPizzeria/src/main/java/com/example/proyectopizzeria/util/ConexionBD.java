@@ -20,6 +20,7 @@ public class ConexionBD {
             con = DriverManager.getConnection(URL, USER, PWD);
         } catch (SQLException e) {
             System.out.println("Error de conexión.");
+            e.printStackTrace();
         }
         return con;
     }

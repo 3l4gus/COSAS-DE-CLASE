@@ -50,6 +50,8 @@ INSERT INTO pizzas (nombre, descripcion, precio, imagen, activa) VALUES
 ('Hawaiana', 'Mozzarella, jamón cocido, piña y albahaca', 11.50, 'pizza_hawaiana.jpg', TRUE),
 ('Jamón y queso', 'Mozzarella, jamón cocido, tomate y albahaca', 10.50, 'pizza_jamon_y_queso.jpg', TRUE),
 ('Carbonara', 'Mozzarella, parmesano, queso rallado, huevo, bacon y albahaca', 12.00, 'pizza_carbonara.jpg', TRUE),
-('Jamón serrano', 'Mozzarella, jamón serrano, tomates cherry, tomate y rúcula', 12.00, 'pizza_jamon_serrano.jpg', TRUE),
+('Jamón serrano', 'Mozzarella, jamón serrano, tomates cherry, tomateusuariousuario y rúcula', 12.00, 'pizza_jamon_serrano.jpg', TRUE),
 ('Pecado carnal', 'Mozzarella, pepperoni, carne de ternera, bacon, jamón cocido y albahaca', 13.00, 'pizza_pecado_carnal.jpg', TRUE),
 ('Olivera', 'Mozarella, jamón cocido, patatas fritas, huevos fritos, salsa cheddar y orégano', 14.00, 'pizza_olivera.jpg', TRUE);
+
+SELECT * FROM usuarios;

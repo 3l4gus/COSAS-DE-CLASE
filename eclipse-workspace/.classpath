@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="Boletin4/src"/>
+	<classpathentry kind="src" path="BoletinRepaso_1Trimestre/src"/>
+	<classpathentry kind="src" path="Ejercicio1/src"/>
+	<classpathentry kind="src" path="Examen_PSP_1Trimestre/src"/>
+	<classpathentry kind="src" path="explicacion1/src"/>
+	<classpathentry kind="src" path="Explicacion2/src"/>
+	<classpathentry kind="src" path="Explicacion3/src"/>
+	<classpathentry kind="src" path="Explicacion4/src"/>
+	<classpathentry kind="src" path="Explicacion5/src"/>
+	<classpathentry kind="src" path="ExplicacionHilos/src"/>
+	<classpathentry kind="src" path="ExplicacionHilos2/src"/>
+	<classpathentry kind="src" path="PracticandoExamen1erTrimestre/src"/>
+	<classpathentry kind="src" path="PT1_1Trimestre/src"/>
+	<classpathentry kind="src" path="PT1_Hilos/src"/>
+	<classpathentry kind="src" path="PT2_1Trimestre/src"/>
+	<classpathentry kind="src" path="PT2_2Trimestre/src"/>
+	<classpathentry kind="src" path="PT2_Hilos/src"/>
+	<classpathentry kind="src" path="PT3_1Trimestre/src"/>
+	<classpathentry kind="src" path="PT4_1Trimestre/src"/>
+	<classpathentry kind="output" path="Boletin4/bin"/>
+</classpath>

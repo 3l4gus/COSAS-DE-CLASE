@@ -1,8 +1,2 @@
-/**
- * 
- */
-/**
- * 
- */
-module Boletin4 {
+module JuegoAventureros {
 }

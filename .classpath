@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="eclipse-workspace/Boletin4/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/BoletinRepaso_1Trimestre/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/Ejercicio1/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/Examen_PSP_1Trimestre/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/explicacion1/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/Explicacion2/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/Explicacion3/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/Explicacion4/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/Explicacion5/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/ExplicacionHilos/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/ExplicacionHilos2/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/PracticandoExamen1erTrimestre/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/PT1_1Trimestre/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/PT1_Hilos/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/PT2_1Trimestre/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/PT2_2Trimestre/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/PT2_Hilos/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/PT3_1Trimestre/src"/>
+	<classpathentry kind="src" path="eclipse-workspace/PT4_1Trimestre/src"/>
+	<classpathentry kind="src" path="IdeaProjects/Actividad_BDOO/src"/>
+	<classpathentry kind="src" path="IdeaProjects/BDOO/src"/>
+	<classpathentry kind="src" path="IdeaProjects/BDR/src"/>
+	<classpathentry kind="src" path="IdeaProjects/Correcciones/src/main/java"/>
+	<classpathentry kind="src" path="IdeaProjects/Drawer/src/main/java"/>
+	<classpathentry kind="src" path="IdeaProjects/EjemploFichero/src"/>
+	<classpathentry kind="src" path="IdeaProjects/Ejercicio_Ficheros_Secuenciales/src"/>
+	<classpathentry kind="src" path="IdeaProjects/EjercicioHerenciasFicheros/src"/>
+	<classpathentry kind="src" path="IdeaProjects/EjercicioLombok/src"/>
+	<classpathentry kind="src" path="IdeaProjects/EjerciciosClase2_Parte1/src/main/java"/>
+	<classpathentry kind="src" path="IdeaProjects/ExamenNelsonTrimestre1_AgustinOlivera/src/main/java"/>
+	<classpathentry kind="src" path="IdeaProjects/FicheroAccesoDirecto/src"/>
+	<classpathentry kind="src" path="IdeaProjects/FicheroBinario/src"/>
+	<classpathentry kind="src" path="IdeaProjects/Herencias/src"/>
+	<classpathentry kind="src" path="IdeaProjects/Practica_01/src"/>
+	<classpathentry kind="src" path="IdeaProjects/PrimerProyecto/src/main/java"/>
+	<classpathentry kind="src" path="IdeaProjects/ProyectO_Programadores_ModExamen/src/main/java"/>
+	<classpathentry kind="src" path="IdeaProjects/ProyectO_Programadores/src/main/java"/>
+	<classpathentry kind="src" path="IdeaProjects/ProyectoPizzeria/src/main/java"/>
+	<classpathentry kind="src" path="IdeaProjects/Repaso_01/src"/>
+	<classpathentry kind="src" path="IdeaProjects/Repaso_02/src"/>
+	<classpathentry kind="src" path="IdeaProjects/untitled/untitled/src"/>
+	<classpathentry kind="src" path="PMDM/android-clips/android-frontend-clips/app/build/generated/source/buildConfig/androidTest/internet/debug"/>
+	<classpathentry kind="src" path="PMDM/android-clips/android-frontend-clips/app/build/generated/source/buildConfig/internet/debug"/>
+	<classpathentry kind="src" path="PMDM/android-clips/android-frontend-clips/app/src/androidTest/java"/>
+	<classpathentry kind="src" path="PMDM/android-clips/android-frontend-clips/app/src/main/java"/>
+	<classpathentry kind="src" path="PMDM/android-clips/android-frontend-clips/app/src/test/java"/>
+	<classpathentry kind="src" path="PMDM/android-introduction/app/src/androidTest/java"/>
+	<classpathentry kind="src" path="PMDM/android-introduction/app/src/main/java"/>
+	<classpathentry kind="src" path="PMDM/android-introduction/app/src/test/java"/>
+	<classpathentry kind="src" path="PMDM/android-sessions/android-frontend-sessions/app/build/generated/data_binding_base_class_source_out/internetDebug/out"/>
+	<classpathentry kind="src" path="PMDM/android-sessions/android-frontend-sessions/app/build/generated/source/buildConfig/internet/debug"/>
+	<classpathentry kind="src" path="PMDM/android-sessions/android-frontend-sessions/app/src/androidTest/java"/>
+	<classpathentry kind="src" path="PMDM/android-sessions/android-frontend-sessions/app/src/main/java"/>
+	<classpathentry kind="src" path="PMDM/android-sessions/android-frontend-sessions/app/src/test/java"/>
+	<classpathentry kind="lib" path="Dam 2º/Acceso a datos/db4o.jar"/>
+	<classpathentry kind="lib" path="IdeaProjects/Correcciones/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="IdeaProjects/Drawer/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="IdeaProjects/EjerciciosClase2_Parte1/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="IdeaProjects/ExamenNelsonTrimestre1_AgustinOlivera/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="IdeaProjects/PrimerProyecto/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="IdeaProjects/ProyectO_Programadores_ModExamen/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="IdeaProjects/ProyectO_Programadores/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="IdeaProjects/ProyectoPizzeria/.mvn/wrapper/maven-wrapper.jar"/>
+	<classpathentry kind="lib" path="Librerias Java/db4o.jar"/>
+	<classpathentry kind="lib" path="Librerias Java/lombok.jar"/>
+	<classpathentry kind="lib" path="Librerias Java/mysql-connector-j-9.7.0.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/internetDebug/processInternetDebugResources/R.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/internetDebugAndroidTest/processInternetDebugAndroidTestResources/R.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/compile_app_classes_jar/internetDebug/bundleInternetDebugClassesToCompileJar/classes.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/merged_java_res/internetDebug/mergeInternetDebugJavaResource/base.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/merged_java_res/internetDebugAndroidTest/mergeInternetDebugAndroidTestJavaResource/feature-app.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/project_dex_archive/internetDebug/dexBuilderInternetDebug/out/41a193f859a9b23b34ce78cc989ad5da2b6a77b251669aa3a5e5777badaba9e9_0.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/project_dex_archive/internetDebug/dexBuilderInternetDebug/out/41a193f859a9b23b34ce78cc989ad5da2b6a77b251669aa3a5e5777badaba9e9_1.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/project_dex_archive/internetDebug/dexBuilderInternetDebug/out/41a193f859a9b23b34ce78cc989ad5da2b6a77b251669aa3a5e5777badaba9e9_2.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/project_dex_archive/internetDebug/dexBuilderInternetDebug/out/41a193f859a9b23b34ce78cc989ad5da2b6a77b251669aa3a5e5777badaba9e9_3.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/project_dex_archive/internetDebugAndroidTest/dexBuilderInternetDebugAndroidTest/out/f300a021b154e5402f672a9327e4b8fd3c449b176e031c9935fcdc51365478a1_0.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/project_dex_archive/internetDebugAndroidTest/dexBuilderInternetDebugAndroidTest/out/f300a021b154e5402f672a9327e4b8fd3c449b176e031c9935fcdc51365478a1_1.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/project_dex_archive/internetDebugAndroidTest/dexBuilderInternetDebugAndroidTest/out/f300a021b154e5402f672a9327e4b8fd3c449b176e031c9935fcdc51365478a1_2.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/app/build/intermediates/project_dex_archive/internetDebugAndroidTest/dexBuilderInternetDebugAndroidTest/out/f300a021b154e5402f672a9327e4b8fd3c449b176e031c9935fcdc51365478a1_3.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-clips/android-frontend-clips/gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debugAndroidTest/processDebugAndroidTestResources/R.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/compile_app_classes_jar/debug/bundleDebugClassesToCompileJar/classes.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/merged_java_res/debug/mergeDebugJavaResource/base.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/merged_java_res/debugAndroidTest/mergeDebugAndroidTestJavaResource/feature-app.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/4ef1a6ce82d5fcbf7cb0b0269de11778c6e11086af77e2f8245d132d856181cf_0.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/4ef1a6ce82d5fcbf7cb0b0269de11778c6e11086af77e2f8245d132d856181cf_1.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/4ef1a6ce82d5fcbf7cb0b0269de11778c6e11086af77e2f8245d132d856181cf_2.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/4ef1a6ce82d5fcbf7cb0b0269de11778c6e11086af77e2f8245d132d856181cf_3.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/project_dex_archive/debugAndroidTest/dexBuilderDebugAndroidTest/out/13e1b1586e9d88314667aa6d8739a4e2e520a8a86d82d53a0403835a49f5c46f_0.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/project_dex_archive/debugAndroidTest/dexBuilderDebugAndroidTest/out/13e1b1586e9d88314667aa6d8739a4e2e520a8a86d82d53a0403835a49f5c46f_1.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/project_dex_archive/debugAndroidTest/dexBuilderDebugAndroidTest/out/13e1b1586e9d88314667aa6d8739a4e2e520a8a86d82d53a0403835a49f5c46f_2.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/app/build/intermediates/project_dex_archive/debugAndroidTest/dexBuilderDebugAndroidTest/out/13e1b1586e9d88314667aa6d8739a4e2e520a8a86d82d53a0403835a49f5c46f_3.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-introduction/gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-sessions/android-frontend-sessions/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/internetDebug/processInternetDebugResources/R.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-sessions/android-frontend-sessions/app/build/intermediates/merged_java_res/internetDebug/mergeInternetDebugJavaResource/base.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-sessions/android-frontend-sessions/app/build/intermediates/project_dex_archive/internetDebug/dexBuilderInternetDebug/out/7b13ed7eacbbbd05c28aa85f6a1f703e4c3c043204e707c7fc12724e99c7d0aa_0.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-sessions/android-frontend-sessions/app/build/intermediates/project_dex_archive/internetDebug/dexBuilderInternetDebug/out/7b13ed7eacbbbd05c28aa85f6a1f703e4c3c043204e707c7fc12724e99c7d0aa_1.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-sessions/android-frontend-sessions/app/build/intermediates/project_dex_archive/internetDebug/dexBuilderInternetDebug/out/7b13ed7eacbbbd05c28aa85f6a1f703e4c3c043204e707c7fc12724e99c7d0aa_2.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-sessions/android-frontend-sessions/app/build/intermediates/project_dex_archive/internetDebug/dexBuilderInternetDebug/out/7b13ed7eacbbbd05c28aa85f6a1f703e4c3c043204e707c7fc12724e99c7d0aa_3.jar"/>
+	<classpathentry kind="lib" path="PMDM/android-sessions/android-frontend-sessions/gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="lib" path="Proyectos Kotlin Android/gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="output" path="IdeaProjects/Actividad_BDOO/out/production/Actividad_BDOO"/>
+</classpath>
